@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T16:33:11.385862+00:00",
+  "last_updated": "2026-12-19T15:38:49.618551+00:00",
   "team": {
     "name": "Miami Hurricanes",
     "abbreviation": "MIA",
@@ -17,10 +17,58 @@
   },
   "news": [
     {
+      "title": "Sights and sounds from the first round of the College Football Playoff",
+      "summary": "The four first-round venues share at least one crucial commonality -- the energy is going to be off the charts.",
+      "url": "https://www.espn.com/college-football/story/_/id/50819139/college-football-playoff-first-round-sights-sounds",
+      "published": "2026-12-19T04:56:24Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761638_568x319_16-9.png"
+    },
+    {
+      "title": "Connelly: Breaking down Saturday's CFP first-round games",
+      "summary": "We cover all the angles for Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
+      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
+      "published": "2026-12-19T04:19:30Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1215/r1760464_1296x729_16-9.jpg"
+    },
+    {
+      "title": "Live: Top moments and takeaways from the CFP first round",
+      "summary": "All the action and analysis from the first four games of the 2026 CFP.",
+      "url": "https://www.espn.com/college-football/story/_/id/50819169/cfp-live-highlights-takeaways",
+      "published": "2026-12-19T04:52:59Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761823_608x342_16-9.jpg"
+    },
+    {
+      "title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
+      "summary": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
+      "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
+      "published": "2026-12-18T23:02:59Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756454_608x342_16-9.jpg"
+    },
+    {
+      "title": "2026 CFP, bowl game picks: We predicted the score of every game",
+      "summary": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
+      "published": "2026-12-18T23:03:04Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
+    },
+    {
+      "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+      "summary": "A Texas appeals court denied an NCAA request for an emergency order, keeping Texas Tech QB Thomas Castellanos on track to play in the College Football Playoff.",
+      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+      "published": "2026-12-19T13:34:38Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761299_1296x729_16-9.jpg"
+    },
+    {
       "title": "What every team is wearing for the first round of the CFP",
       "summary": "Miami's retro threads top the best uniform looks of the first round of the College Football Playoff.",
       "url": "https://www.espn.com/college-football/story/_/id/50813533/college-football-playoff-first-round-uniforms",
-      "published": "2026-12-18T14:43:39Z",
+      "published": "2026-12-19T02:00:01Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1218/r1761410_608x342_16-9.jpg"
     },
@@ -31,14 +79,6 @@
       "published": "2026-12-18T13:27:11Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1209/r1757703_1296x729_16-9.jpg"
-    },
-    {
-      "title": "Connelly: Breaking down all four CFP first-round games",
-      "summary": "We cover all the angles for Indiana-BYU, Iowa-Tennessee, Boise State-Texas and Texas Tech-Miami.",
-      "url": "https://www.espn.com/college-football/story/_/id/50801118/connelly-cfp-first-round-preview",
-      "published": "2026-12-18T14:41:43Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756403_608x342_16-9.jpg"
     },
     {
       "title": "Judge grants TRO to Texas Tech's Thomas Castellanos, clearing QB to play in CFP",
@@ -87,22 +127,6 @@
       "published": "2026-12-17T11:45:18Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1216/r1760689_608x342_16-9.jpg"
-    },
-    {
-      "title": "2026 CFP, bowl game picks: We predicted the score of every game",
-      "summary": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
-      "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-      "published": "2026-12-17T03:46:37Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
-    },
-    {
-      "title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
-      "summary": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
-      "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
-      "published": "2026-12-17T03:46:49Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756454_608x342_16-9.jpg"
     },
     {
       "title": "Miami's focused on defensive improvements ahead of playoff opener",
@@ -233,115 +257,91 @@
       "image": "https://a.espncdn.com/photo/2026/1208/r1757430_608x342_16-9.jpg"
     },
     {
-      "title": "Sources: Miami OC Shannon Dawson verbally accepts FAU head coaching job",
-      "summary": "Miami offensive coordinator Shannon Dawson has verbally accepted the Florida Atlantic head coaching job and the sides are working to finalize a deal, sources told ESPN's Pete Thamel. He will remain with the Hurricanes through their CFP run.",
-      "url": "https://www.espn.com/college-football/story/_/id/50736866/miami-offensive-coordinator-shannon-dawson-verbally-accepts-florida-atlantic-head-coach-job",
-      "published": "2026-12-10T01:56:42Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1757977_600x400_3-2.jpg"
-    },
-    {
-      "title": "Ranking the top 75 college football recruiting classes for 2027",
-      "summary": "Where the top 75 classes stand at the conclusion of the early signing period.",
-      "url": "https://www.espn.com/college-football/recruiting/story/_/id/48503376/2027-college-football-recruiting-class-rankings-top-teams-schools",
-      "published": "2026-12-08T18:48:49Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1202/r1754655_608x342_16-9.jpg"
-    },
-    {
-      "title": "Bobo, Dawson, McGiven, Ezell, Knowles all Broyles finalists for top assistant",
-      "summary": "Georgia's Mike Bobo, Miami's Shannon Dawson, Utah's Kevin McGiven, Wake Forest's Rob Ezell and  of Wake Tennessee's Jim Knowles are all finalists for the Broyles Award.",
-      "url": "https://www.espn.com/college-football/story/_/id/50722712/bobo-dawson-mcgiven-ezell-knowles-broyles-finalists",
-      "published": "2026-12-08T16:45:14Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757285_600x400_3-2.jpg"
-    },
-    {
-      "title": "Miami to hire Oregon State's Mitch Dahlen as new offensive coordinator - Yahoo Sports",
-      "summary": "Miami to hire Oregon State's Mitch Dahlen as new offensive coordinator&nbsp;&nbsp;Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLXRmVDZXYnNTM25tckF4bU5jeDBCczc1WXJadGN4SGctSXktRl9uSjYwR2pjRXhVNThuTDU2N3p0NHM4TTIxQlYzZi01OWk2ZnVSdkJvSnpZeUVvWkR1RFhkZUJDMG1fRUswTWxDSDgtb3NOaDg3SklNVnJwSVBfc3N6eTdWbU5jMUJtajNRdGRmVS1TTFFFYVVYRjlwYzNNWmZhN3BvZEVLWUNtM2dEbjhHT25LSlVLWVBQS1pUZEF1ZG1FdlVHMzdVeXc0UFZ1eGtidURSaFBZSDN5dzdvSlF3?oc=5",
-      "published": "Fri, 18 Dec 2026 00:05:00 GMT",
-      "source": "Google News",
-      "image": "",
-      "category": "news"
-    },
-    {
       "title": "Meet Mitch Dahlen: Miami's new offensive coordinator threw deep more than anyone in America in 2026 - 247Sports",
       "summary": "Meet Mitch Dahlen: Miami's new offensive coordinator threw deep more than anyone in America in 2026&nbsp;&nbsp;247Sports",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNksyTlkwOTBRcjc2WmlQU0lBZjBvejJhMkZPMmtYMFJ0V2RLUVI2ei14RFhrY2k1dnNzRGFqRnBaUldZVy1XOWdDc0d3Qm9VWFVWS1NLT2JOYTNvYUdlcTRkX052ZHRXX3pudFJQMloyX2xFMUhqdERQdUlKellWSXBleTl4Z0xuZFRZU0NTMTdBUEc0X2pyQ2tFUG9TUUJMN1ROZTVXWEFPZHZJMHJSWFJUenROeklpZHhOSzJkT3BUNUdQanBfVVJOYWt1WTRsRjVOczFEWGZTV2dWaTdGZ1RIbUhCTEQ4cVk0aGFpMzJSdTlXNEFsVHhkQ3JobHAyU3hYQXliSGN0OFpPM3lQeVFR?oc=5",
-      "published": "Fri, 18 Dec 2026 00:00:17 GMT",
+      "published": "Thu, 17 Dec 2026 21:56:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Hurricanes’ Mario Cristobal has his new offensive coordinator. What to know - Miami Herald",
-      "summary": "Hurricanes’ Mario Cristobal has his new offensive coordinator. What to know&nbsp;&nbsp;Miami Herald",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVpGYTlycXdnN1VCeTJKbE4zdUd0SnpMX1lDN0hpajY3U2ozUjdSSFFpbUd2ODVmcE9mS19yLVc2NjRuYWcxMmtScldDYWlzLXRtcUVPQjNsMGRpUnZLaDNrWU5nbU1hS0t1WGNMN2YxUHljbHItVEc5cXhxdUpyek52OGpLQWFDVHd3XzdvYm9vQdIBkgFBVV95cUxNQTRqdlNpRTJoY1pxSFRTaThDTlJ6UEtxbC13RHFKNHY4LVc4dE9TWVFTNkN4a3BZMzBHcVhDbVJWZVhaYWxiRGtuaUZHSk4zTG10T0hNcHVER21FR1B2bnhLWllRblI3aU51SDYxR0Z2am5GSUM1Y3ZKeTRCOEs5T1NjMjQ3TFZRZEY2cmhIYjZUUQ?oc=5",
-      "published": "Fri, 18 Dec 2026 00:09:00 GMT",
+      "title": "Three things I know, three things I think about new Miami OC Mitch Dahlen - 247Sports",
+      "summary": "Three things I know, three things I think about new Miami OC Mitch Dahlen&nbsp;&nbsp;247Sports",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRk8za0RteWQ5bHRiNk5LSk1kcUU5VHZwSjkwTlZycFRQbmd4d01acTRqekt6T3dwMUs0Z2lFMTU3dHdpODA0QVVncnlZY29Ob1R6cUQwWEFFazdPN3l4OUNSdFZBZ281eUhrV29pTGF5RS00Q1BkV1oyY21fQkl5STVVOG5ibi1aMDc5RU5mdVBld19ldldrVDd1blpBX3lYZDdaV3RBcktMQkhmbnBkQkcteGVDTzIxbFo0cVpIQjRBWmppdDJjdXhzd3lUdnNYd3RuaTdJMjJiS1U2Mk40MmlQZzVSR3NBSVJZWl92MnN2XzI1SmJtZ2JiaFU0dFRU?oc=5",
+      "published": "Sat, 19 Dec 2026 14:31:44 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "3 ideal landing spots for Jackson Cantwell and 3 more that would raise eyebrows - Canes Warning",
-      "summary": "3 ideal landing spots for Jackson Cantwell and 3 more that would raise eyebrows&nbsp;&nbsp;Canes Warning",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeFo0cG5TMDRzVEhZd0lhTFVrNFp6THlVTFdRNFBXOElLUl95WXRPWUdjb1lFckxHaGZhdUhMMkxLY3g4VUxhbE5acE9tSElXb3k5TWJDUWlYNjAxYkJpT05jazBZSnh3QnpEQ1U3b1J2VHJ2SzM4dzAxSmxtV1N6SmVsWkNZckpXNm1RRHFzaFB3VWc3cGk3akxCMkVtYm9BdTA4LUwyTQ?oc=5",
-      "published": "Tue, 15 Dec 2026 17:45:00 GMT",
+      "title": "What expected hire of Mitch Dahlen means for transfer portal, recruiting - On3",
+      "summary": "What expected hire of Mitch Dahlen means for transfer portal, recruiting&nbsp;&nbsp;On3",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPemFaZ29Mc29mU0JLdUp3dEt4ZnQyZHY4dzZweVY3ZFdSS2c0dUgyMVRIUXNuaDRCblVvQ2xpOUw5MnhKbFZSQ0UtVHFrdXZDOHhTVUIzUTh2dVh3bGZpWUdYUy1WSW9UbkVaaE11bmI3UVVnV3BUTy1rT05NZjF6ZW95RlVxWWFyOXVydHJVVnNncFd6QW1UY1dlQkZTM0JNTjRtbXhEUzh5eGYwejNwa3p0ZXhQVGNjVGlWeQ?oc=5",
+      "published": "Fri, 18 Dec 2026 01:29:37 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Hurricanes vs. Texas Tech: How to watch first-round CFP game, what to know, keys - Miami Herald",
-      "summary": "Hurricanes vs. Texas Tech: How to watch first-round CFP game, what to know, keys&nbsp;&nbsp;Miami HeraldMiami Gets Unusual Request From Texas Tech Amid QB Eligibility Drama&nbsp;&nbsp;Yahoo SportsMiami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model&nbsp;&nbsp;CBS Sports",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNDJRQ0tMbWtraFc1Wm1BN0F2dWxmdW5LbVJIdkVfbjVzRGZrMnMteFRScWdIYjZQdlV1ZkZKTV92VVZiZmV5UzZoN3IwZmJ0dkZGRkFfcktOTFUwX0pzNkhzV09XM1ZBRmxaVXhyQzl3VEJIV183dTk3cEFveFNMaFdBOTI3dUtNdndhXy1iSmVfUdIBkgFBVV95cUxNMi1OTGw0VmNrQU5OQU9nM0FqQS1XOWlWNGxNLW1yRzRieWJ6WlZqSE95RWZBREpKS1BNRWVyWXJ2X1JfV0k3XzFMZWNrM25sR3lCZURoR3NUQmpWaW5nUWU1b3pSaENQaVBVUnJuREZBV0p6UDVBNjVtNVZUV3BINGtjOHZHSklucy1RQVppemliZw?oc=5",
-      "published": "Fri, 18 Dec 2026 14:40:32 GMT",
+      "title": "NCAA asks for ruling on Texas Tech QB Thomas Castellanos after he was granted temporary restraining order to play in College Football Playoff against Miami - Yahoo Sports",
+      "summary": "NCAA asks for ruling on Texas Tech QB Thomas Castellanos after he was granted temporary restraining order to play in College Football Playoff against Miami&nbsp;&nbsp;Yahoo SportsTexas Tech vs Miami Prediction, Pick, College Football Playoff Odds for Saturday, Dec. 19&nbsp;&nbsp;Action NetworkMiami Hurricanes welcome key reinforcements as Texas Tech get's their starting quarterback back&nbsp;&nbsp;Fox News",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQUVhYLXhQTk1JWlcwNl9pc19IaHlUSVVxY2R5RGdYbEhoQ1VrWmJMT1ZHc3ZSWms3dVQ1YWhxMl82and2OUd0Rk8xbUxoQXlGYkhMUXV4MlJWa2RoQ2E0UUJPS1lNUW9iV1BFQUNmdzZRbmdaNG0wcGhTcWNKLU8teENwVnNUYThpcWVUNUVkQ0lqMmZqeFZqeTZVZXlLeFNsaHJCUUlEY1lvQVl5bXctaWNXUmYwTU9JeGJGaXVIS05OUC03RE1FVE05YW90RUo4SXhGdEZXYldzSC1ROXA5QzlySGpEbmlUa0R0MzRqYjU3ckFDSjh4OWlMOE15TV8xX2ZUX1pDNGMzUnhqcXl0UkJmMmZsS0d5Q1ZjcVhjdlMzWjBDQ0NQYXBxcm1DQTV4aU9aQWdXUDRFS0VQd3ExckVsTzFRekV4Zy1DeVdNMG5hbVdD?oc=5",
+      "published": "Fri, 18 Dec 2026 20:07:22 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "U Bet CaneSport with Lee Sterling: An inside look at the Miami Hurricanes and college football from a betting standpoint - On3",
-      "summary": "U Bet CaneSport with Lee Sterling: An inside look at the Miami Hurricanes and college football from a betting standpoint&nbsp;&nbsp;On3",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOW41UnpDZVJVZW9YNUtTQV84dTNrV3dIYzJZSzgwaHh3UGZYRnpXeEY0NHF5TTljdnJfU3VGR2F6TDE4REY0MDRwU25pcjN0ZU03cUkwSnE5X2R5ZEZpTm8yVzlrdU9sQUhVSlZQRlhLVHZUSFhXVVpWbjJ1OWFlWTlNSmxvR3B1MUpYOWQ5cU53T28zX2ZWSDdLa0p3dmhJaC1QTy1aWXgyNHktUHU2cGNfY2pVZnhId0U1WVlnVF9iTmwwd3JrWFp5X1Y0MkJ3VGRpWDluUXRBVHRKY2JkUHlHUEdER2V6SDRSd2ZNSzNvQ0ZTYnhsTHc2cW9sMUhU?oc=5",
-      "published": "Fri, 18 Dec 2026 16:19:21 GMT",
+      "title": "All About Recruiting: Miami a top school for elite former Ohio State DL commit - On3",
+      "summary": "All About Recruiting: Miami a top school for elite former Ohio State DL commit&nbsp;&nbsp;On3",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0dQRWVwc2JiR2lrV3MxVlMzLUJoaWxiREVVT0pCenE5VE1nODJQN0NyUFVLSGd0ZlQ3cGtJc1oyYjhhM2FJUzNNSC1VLTNqeDdJS2Y4S1NvZF92UnR3dXQ4cng3LUo4QXVMR3B1bnFwR25TSG1oVnVveThFdDVheURYeEo1a2NZcGZfRVF2dzhJMmFsVERhMVBpcEoxQ0VYYnlJVHBtOXdzVEwwdWxqWU5OUUo0elZWbzZIWlZUZGd5Tld6?oc=5",
+      "published": "Sat, 19 Dec 2026 00:49:12 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "What every team is wearing for the first round of the CFP - ESPN",
-      "summary": "What every team is wearing for the first round of the CFP&nbsp;&nbsp;ESPN",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRWI1NW54YVVxeEw2NkNpZ0NyaUN5ZUU5WjhPRUFrZGk1eUxNMHhFUGJ4a1Vud0QtRklNVHV0cFZ0YTRJWWFrekVGcUtUSVkyclpidWJHS1BGdEdHQ2dIZkwwNGZvWEVPYmhOMjVhNlZIanFuQ0VSSmFXM0NpRERIQ2tZbW9EZDE2ZF9VXzNRMW91TnV3Nk04U2dDWGtqU1JfSm9Zc3J3?oc=5",
-      "published": "Fri, 18 Dec 2026 14:43:00 GMT",
+      "title": "What To Expect From This Weekend’s CFP Games - Defector",
+      "summary": "What To Expect From This Weekend’s CFP Games&nbsp;&nbsp;Defector",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05THBFWTdxWllIR2VIVTRfWFEyXzFUMUp5XzB0T3ozZkFicDRzNkhHcEY3Sm9qek1HWGEyQVgxOFBZVUROVl9uYTJvLWRDMzVZMjZ6aHFoQmIxX21aXzdvZGRlLUZ4bkdIRjhGR0Zsc2Rydw?oc=5",
+      "published": "Fri, 18 Dec 2026 15:44:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Can Miami Hurricanes win the national championship? 3 reasons why they could - The Palm Beach Post",
-      "summary": "Can Miami Hurricanes win the national championship? 3 reasons why they could&nbsp;&nbsp;The Palm Beach Post",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWFNaaTQ5dklpNHN0YkU1VlB1Qnkwd2xrTE4xZEZXOVdIdFJ0bGZxeWQxdDJoZHB6YWFCVkdVaWgzM1UtTXJEd2EyUW10SXJlSkl1SnI2SGhRZXpGX3BTdGtIbmhSSW81aTRYT3BxNE9tOG5KaGZjTUNqTVgtMWEzb0otbVluSEpzVTVwUFJPaUpNNmZ3SUVRSXhTUXZZT3c5RnEwaXZrNmZyU0hFbkhjZno2ZzQ3SDZ4WjFPMF9rR2xMZDQ2SG52TXJJa0I?oc=5",
-      "published": "Fri, 18 Dec 2026 11:02:00 GMT",
+      "title": "How to bet on the 2026 College Football Playoff: First-round odds, matchups and betting guide - New York Post",
+      "summary": "How to bet on the 2026 College Football Playoff: First-round odds, matchups and betting guide&nbsp;&nbsp;New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2s1Rk9VU2cxMmFkQVg1SmU3bzZhTUdFcWhCbFVEWEJ5TnptM2ZneW1uYmotdVc0dXZ3WUpnUXJYd05Famo4SklWeE9MLWY2ZzQtempURVg5ZWlPR1VGNHRxR18tNEhobTJJX3pIaS0wd2JxaTRZUE1UekU3Y1I4VUQ1bjllaXdtS1ZnQmNoVkgxZXZVcUtmODZaUlpudTBaVkJiaE01a0JXaDN5ZFRHaEt3M1RnaTBhWm1vbVZ4QVFkUUpwWUs5NVNB?oc=5",
+      "published": "Fri, 18 Dec 2026 17:00:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Perkins: Here’s a scenario where Dolphins would be wise to try to acquire Lamar Jackson - Sun Sentinel",
-      "summary": "Perkins: Here’s a scenario where Dolphins would be wise to try to acquire Lamar Jackson&nbsp;&nbsp;Sun Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNy1MRlNPZmxzclFXSENkLW5pUmVPV0tJU0NXaGZjVFllbThKQnNFMXlzRlE2STc1TUFnT1lzM3g2aUstZHMwLWJNcVRuTlVLVk5ZWWQwb2Nwc184eGtoYUZxWHY4ZDF2aEh1SWdqOGVSYWREbGl4Sjl3cU9VbHNJLVpjQUM5a2tsTGxiVXNwQVRPblBZaTNOWXBWeVFWbnROZ0twODdBRWl0QmE1OGNvbjJJd1JObmJQaThTZmRxREdxUUlt?oc=5",
-      "published": "Wed, 16 Dec 2026 18:25:06 GMT",
+      "title": "Miami Hires a New Quarterback-Centered, Offensive Coordinator Pointing Towards Future Plan - Sports Illustrated",
+      "summary": "Miami Hires a New Quarterback-Centered, Offensive Coordinator Pointing Towards Future Plan&nbsp;&nbsp;Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTV9WbzFwRXFSNk4tNFJxUi1wM2FaNWhyMXdkeTRVbmxsYTdzb29ncDNxQTNPOGtyRERYZlRCU2l5ZUJ5a3ZITFo2ckkzOHpoanMweGV2VzIzcUJlYXBsVUx0Qm9HOW81R2tRNE9yNUZweTZEcXgzWjJQZEh2SFF5bnUtMTdfRzBJNFdLMTlIaXhXcGs3N3liMnRBblVzVW1GZ3ZNVFVrUjJmb1l0RXJVa3NuSHc3cEtxcEUyUTRVNnU2aW1zVW1uRQ?oc=5",
+      "published": "Fri, 18 Dec 2026 00:16:32 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Miami Hurricanes College Football Playoff Preview - Complex",
-      "summary": "Miami Hurricanes College Football Playoff Preview&nbsp;&nbsp;Complex",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkJnQ0UwRWs3SS1xam5PVWVjWW1qSVJnMDBXZ0RyYlQ2LWlRZ3FBZUtGR190aThsRmlPV2ZrcmNLZm9kQnI3Y0tCcGFEcDFkNDlacVg5dG5lUXktY0N2VFlJS05RM2FhbWMxbHVZbWREaWM3QnZWWTh4eTJlTUI3eURibzQyUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 15:15:17 GMT",
+      "title": "Miami to hire former Alabama assistant as new offensive coordinator, per report - Saturday Down South",
+      "summary": "Miami to hire former Alabama assistant as new offensive coordinator, per report&nbsp;&nbsp;Saturday Down South",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNWNxWEg4cHFkbjFFSDkwNVlxd3NSYlRhcHNuR25vNjBRVXRQQlZYT2FUZmJyNjVTc3I3Y0Q2UExaYVFwdGJVRkN3X3ZVUnRHSGJZUDA3dGxUc09fcy1ndDBFQjFDbWZ2b1A0aTBZQTZRZlFhV3ZPZzBtaWFIWEw2amQ3elJXTTRwNGJfN3hMN2ROSUtjMEdFS3ZIVnBaYU9YbTFDMVhiNXg5ZUFWSVFsV2ZxYlVSTmNycnNLa0VCSkRwQlBaNjVqelNWTFU1d1da?oc=5",
+      "published": "Fri, 18 Dec 2026 00:35:00 GMT",
+      "source": "Google News",
+      "image": "",
+      "category": "news"
+    },
+    {
+      "title": "\"It Means Everything to Have This Opportunity\" - Miami Hurricanes",
+      "summary": "\"It Means Everything to Have This Opportunity\"&nbsp;&nbsp;Miami Hurricanes",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlltUXVyZkNGWldNSm93ZS1xa2dkUVczdm05Y0JIb1ZuRWl5N2prYkdSVTdvMDJGeFJnV0h3dmZTYUN1QWh5MFZXeXIyOVBucDdlVDdwSkN1QjBvNnAyT1JSaXJ2MEtvbXA0WEJ2T0tNclZOMlN4YmVkSkhLTGlZMUtqVkpRTzUwT3NWbzVnNHZ0aTY5SFAtdFFTbnQ1YU42Tk5mbnZFM2VyaEpMR0NVeA?oc=5",
+      "published": "Wed, 16 Dec 2026 17:38:07 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
@@ -2434,17 +2434,10 @@
   },
   "recruiting": [
     {
-      "title": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class - On3",
-      "summary": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class&nbsp;&nbsp;On3",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXRKbWhwTG41aDVKZmVmd2paS2hwdDk3TmMyVXZBOVBhR05BdWZBZ2N3QzQ5ZW1kdUJSZ1d0X19fM29FZVZlRzNmaURIeUtEV2NMRmdHbXVnelZLRVphR05PYV94M1FuUDcxQldmX0FJUHNwXzFqelRsN2VDM0ttd0xFY3pVb3VGTVkwVTkxVWRpVEVoUXJxUkNMbUd4OWxxTUxzVjV4SjFqTGVKdlY2YjdjVmYxVWlEYlAtZ2d5V2VpQUhjbTNSaUprdEhqLXM?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "source": "Rivals Recruiting"
-    },
-    {
-      "title": "5-star QB commit Israel Abrams puts the word out that Miami's 2027 class is coming - Canes Warning",
-      "summary": "5-star QB commit Israel Abrams puts the word out that Miami's 2027 class is coming&nbsp;&nbsp;Canes Warning",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm91UWFRb2tsTUp3WEl1NW02QUo0b0FLcFZZSXBwTWxCYWgySlZfb2MydUljTTl3UW00WnBuN0U3dFY2UFRNVGdjN0liZVpWc2pxUHFRNEI1R2Z1RHZlcngzSHNNUExwRHBLN0hfd3k5UkM1QWVJQ3FJSDZmZ2pnZ0QyRU1JajZGbDJHSEo0QWwzX3FNU3haWVVvQndILVhpdHhwUThZRmxHLTA?oc=5",
-      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "title": "Meet The Commits: Miami continuing to build nation's No. 1 ranked recruiting class - On3",
+      "summary": "Meet The Commits: Miami continuing to build nation's No. 1 ranked recruiting class&nbsp;&nbsp;On3",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbzhFR3N1Zm9Xd19saHdCWjBSMkJocGoyU21hbmY4VTBBekI0OFM4bnRDSUM2Z0RnUlVNRE9uOW5xRWNzU2ZHMmF1bm5RMFkzaFNtR0gzREdnVXJkTnhQdVlyUUtpUy1lS01sOVFxamhpTTIwSUpFbDUwWUFpLWFKWDBCdEFZSjEzUUFFLVJoRjNhRFZUWE15MVhobVBpekZXWlJXWHJYdmNKcE5sQVE2RUFZVVpNclV0bTAyMC1lLTJja2ZYYWFr?oc=5",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
       "source": "Rivals Recruiting"
     },
     {
@@ -2452,6 +2445,13 @@
       "summary": "2026 college football recruiting class rankings: Top 75 schools&nbsp;&nbsp;ESPN",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDl1cG1MZVRtaVk4dWUwZm5tRkgtb0hKeGdnVzRLNW9jWDlsRktmTlBJd2RKaXo3TENQekxycTF3SGp6c2E0NmtiNElHTjdXWFBrbUwzMXE1MmZyZlBYcFB1SUs3b0hMTXY1QV94MjNyekk3Tzk5R0Y3OEdvYXJQWVZ2ZzNfWXZJYUhWMFg3VDNuVWRTc3FuT2d2MEI2bXlyLUw5RGdzWkFoeUZ3c3FPNGJIY3AtMENDc0JfMmNHVFctbm1Tc29pV0lmblZ1dlU?oc=5",
       "published": "Wed, 04 Feb 2026 08:00:00 GMT",
+      "source": "Rivals Recruiting"
+    },
+    {
+      "title": "5-star QB commit Israel Abrams puts the word out that Miami's 2027 class is coming - Canes Warning",
+      "summary": "5-star QB commit Israel Abrams puts the word out that Miami's 2027 class is coming&nbsp;&nbsp;Canes Warning",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRm91UWFRb2tsTUp3WEl1NW02QUo0b0FLcFZZSXBwTWxCYWgySlZfb2MydUljTTl3UW00WnBuN0U3dFY2UFRNVGdjN0liZVpWc2pxUHFRNEI1R2Z1RHZlcngzSHNNUExwRHBLN0hfd3k5UkM1QWVJQ3FJSDZmZ2pnZ0QyRU1JajZGbDJHSEo0QWwzX3FNU3haWVVvQndILVhpdHhwUThZRmxHLTA?oc=5",
+      "published": "Tue, 04 Aug 2026 07:00:00 GMT",
       "source": "Rivals Recruiting"
     },
     {
@@ -2469,17 +2469,17 @@
       "source": "Rivals Recruiting"
     },
     {
-      "title": "Miami transfer TE Brock Schott returns to home state, commits to Indiana football - Indiana Daily Student",
-      "summary": "Miami transfer TE Brock Schott returns to home state, commits to Indiana football&nbsp;&nbsp;Indiana Daily Student",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHJyUW8xOEVJLVhXcURfVDQtWTRLUk1HN1JxMHkxWU11Z0UwUnUxX0sxQVZhaHdVQl9tUTBIbXdWMFZBbGNHeVhXXzcyU3JKWUtMNEZQeWlkbDhaS3Mxc2FobFlrYjlNSllxb1UxX1RVbHpwUlBSNEhiWi1HeEdBTWVTVDJlQko1aEJyTFVn?oc=5",
-      "published": "Mon, 05 Jan 2026 08:00:00 GMT",
-      "source": "Rivals Recruiting"
-    },
-    {
       "title": "Miami Hurricanes land 6-foot-9 JUCO OT as late 2026 offensive line add - Canes Warning",
       "summary": "Miami Hurricanes land 6-foot-9 JUCO OT as late 2026 offensive line add&nbsp;&nbsp;Canes Warning",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZU1rU1hXWC04OW1kUjlCLXI3ekpVTTg3d2dQUzZQdUkxTUFjdVRKR2swZkhCd0JvUU5vZ0JkLVJLOFI3YXRuY1RSYi1ZUk9rMjBkYUdjaHhPU2UtNGZpMDF4NEYxa0lhTjFWLW5FN25KX0ZSTzNzLVpRRDdPRzdrUEZsR0hlVFVybFI4c1UtcS1oMjBuWlJqREYydw?oc=5",
       "published": "Sat, 11 Apr 2026 07:00:00 GMT",
+      "source": "Rivals Recruiting"
+    },
+    {
+      "title": "Miami transfer TE Brock Schott returns to home state, commits to Indiana football - Indiana Daily Student",
+      "summary": "Miami transfer TE Brock Schott returns to home state, commits to Indiana football&nbsp;&nbsp;Indiana Daily Student",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHJyUW8xOEVJLVhXcURfVDQtWTRLUk1HN1JxMHkxWU11Z0UwUnUxX0sxQVZhaHdVQl9tUTBIbXdWMFZBbGNHeVhXXzcyU3JKWUtMNEZQeWlkbDhaS3Mxc2FobFlrYjlNSllxb1UxX1RVbHpwUlBSNEhiWi1HeEdBTWVTVDJlQko1aEJyTFVn?oc=5",
+      "published": "Mon, 05 Jan 2026 08:00:00 GMT",
       "source": "Rivals Recruiting"
     },
     {
@@ -2518,13 +2518,6 @@
       "source": "On3 Recruiting"
     },
     {
-      "title": "Miami Hurricanes Face Decommitment From Four-Star 2027 Recruit - roundtable.io",
-      "summary": "Miami Hurricanes Face Decommitment From Four-Star 2027 Recruit&nbsp;&nbsp;roundtable.io",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU0tsYU9XMEZsVzhYWEZ0Y3l1NnJPSVhmY0dmSFdQdXVZdmJMa0duNkkxQjdkNGhvbkF3Y2l3T2J4al9JUHVmRGYxdGdDamtEOWZXVGxOTE5BRFY3STRXM1VjbGxTaFJ4ZnlHa0lFMEVJd3JoYzhfbmtLaE9aMzFyaGRoQjJvOGxWVXJaeW5fWFdwbUZVY1M1Y3pHckZneFByZGF3RjdEeDhRelU?oc=5",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "source": "On3 Recruiting"
-    },
-    {
       "title": "Miami loses Four-Star IOL commit in recruiting shake-up - Yahoo Sports",
       "summary": "Miami loses Four-Star IOL commit in recruiting shake-up&nbsp;&nbsp;Yahoo Sports",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVSmhPSlJzZTN5VDBzbGlabzR2VC1Fb3dfU0Z3Um1ZdDRyQVRiRVI1Q0ZPbWVsYUw4Uk55NkVkU1Jyb2JIekdfbEZ0azNlb012czI1ZGJIcVd0TVp4N29BalM2UkNfV3hHVzhpY2dpS1pad3RBVDFqdU44bkxDMlE?oc=5",
@@ -2532,10 +2525,10 @@
       "source": "On3 Recruiting"
     },
     {
-      "title": "Miami has the No. 1 recruiting class in the country following a decommitment from 5-star OL Mark Matthews - 247Sports",
-      "summary": "Miami has the No. 1 recruiting class in the country following a decommitment from 5-star OL Mark Matthews&nbsp;&nbsp;247Sports",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa0xIUWl3MkpTQUFMOUVxQllrQ1RyZ2JMaDNjMHdvMGxtTzRqUS1LR2t4MVd3SFp5ck9MdnUxaEk5UDByc3JQSEo5MDBFNl9RY1c1QUo5UTZKcmJoREpGMkJtbzgzRmgzZS1UbmlfU2hCblFndTBYaUIzNlFRRmFMRDdvS2xIbTgyQnlZcFB0Tk14aWoxS1dFTVFEMzMyTmpiQ19qdVJzSy1fZ0o1YVBoUlFJTTZxdkpzdFduYUduanVJMFlJN2dqUG51aThhMEgxMHNrYm9ralItUVBRVFg1OTR1Z0QwX3VzTURNUy0wUEg?oc=5",
-      "published": "Sun, 08 Nov 2026 08:00:00 GMT",
+      "title": "Miami Hurricanes Add Two New Talents to No. 1 Ranked 2027 Recruiting Class - roundtable.io",
+      "summary": "Miami Hurricanes Add Two New Talents to No. 1 Ranked 2027 Recruiting Class&nbsp;&nbsp;roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzVETHlobUw4VXhTSGlucmFhMVYxNGFhbkdsa1oxNGNtN2lKWklUUm9YRktuZEc0eWhIaHFjSy1USGhHRzcxVkwzakl0WEVHMktSRDNYdUlBYlluUzYxNHlPTENXbkp0UldQZEN4OW1udUJxQi1KelVHM1ZqSUQwQm1PSEVvLXA1aWNoWERfLWd5a2hXNTRTbzg2RmZQQ2N3eU1yUGVLX3U1d2QxSDdKMkxuMndXWURoS2c?oc=5",
+      "published": "Sun, 15 Nov 2026 08:00:00 GMT",
       "source": "On3 Recruiting"
     },
     {
@@ -2543,6 +2536,13 @@
       "summary": "Four-star Texas A&amp;M commit flips to Miami Hurricanes&nbsp;&nbsp;Aggies Wire",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWlzblBmM0dMa19Ga1U0UDRILVB3ODlMcXdjNUJpY3RTMmFMV1ZRbXNZRlFWa0pJampXdjR2NjQ0ekFLcXZGcXJrck1TMl94aGU1aGlPME9aenNjRm9yQ2JmYlZfSWFsZVdQZmpWdHd3WDNHQm55bWpSb3hVWjY5cmNsclN2SGR3NXVFOVh5MEdWZEZ4bS1zcVpWV2E3ejdpOURvOGQxaDlRYW5tTzBTTy1uRlYxc0NQNFFqSDZHNGtMWGQxMjMtMXZvbUF0Tm5LOVM2ZFcyTjItMzZ5eFN3YmRiR3BtRmN4ZGc?oc=5",
       "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "source": "On3 Recruiting"
+    },
+    {
+      "title": "Miami has the No. 1 recruiting class in the country following a decommitment from 5-star OL Mark Matthews - 247Sports",
+      "summary": "Miami has the No. 1 recruiting class in the country following a decommitment from 5-star OL Mark Matthews&nbsp;&nbsp;247Sports",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa0xIUWl3MkpTQUFMOUVxQllrQ1RyZ2JMaDNjMHdvMGxtTzRqUS1LR2t4MVd3SFp5ck9MdnUxaEk5UDByc3JQSEo5MDBFNl9RY1c1QUo5UTZKcmJoREpGMkJtbzgzRmgzZS1UbmlfU2hCblFndTBYaUIzNlFRRmFMRDdvS2xIbTgyQnlZcFB0Tk14aWoxS1dFTVFEMzMyTmpiQ19qdVJzSy1fZ0o1YVBoUlFJTTZxdkpzdFduYUduanVJMFlJN2dqUG51aThhMEgxMHNrYm9ralItUVBRVFg1OTR1Z0QwX3VzTURNUy0wUEg?oc=5",
+      "published": "Sun, 08 Nov 2026 08:00:00 GMT",
       "source": "On3 Recruiting"
     },
     {
@@ -2567,10 +2567,10 @@
       "source": "On3 Recruiting"
     },
     {
-      "title": "Miami Hurricanes Add Two New Talents to No. 1 Ranked 2027 Recruiting Class - roundtable.io",
-      "summary": "Miami Hurricanes Add Two New Talents to No. 1 Ranked 2027 Recruiting Class&nbsp;&nbsp;roundtable.io",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzVETHlobUw4VXhTSGlucmFhMVYxNGFhbkdsa1oxNGNtN2lKWklUUm9YRktuZEc0eWhIaHFjSy1USGhHRzcxVkwzakl0WEVHMktSRDNYdUlBYlluUzYxNHlPTENXbkp0UldQZEN4OW1udUJxQi1KelVHM1ZqSUQwQm1PSEVvLXA1aWNoWERfLWd5a2hXNTRTbzg2RmZQQ2N3eU1yUGVLX3U1d2QxSDdKMkxuMndXWURoS2c?oc=5",
-      "published": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "title": "Recruiting intel: Who remains uncommitted? Which classes could rise? - ESPN",
+      "summary": "Recruiting intel: Who remains uncommitted? Which classes could rise?&nbsp;&nbsp;ESPN",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRVF5Ri1DMV9UUzJ3dzVLVVpwcW9XQVRmS21LRC1TeHFuZElELW5OeWxpallpRnkyRjJsQlZzM2owM21IN0xCdlVpNXFna2xZRXNidVFlMl9PUzVodTlfVVJWX3lQbVgtLXJPQ1VhREtYQzBMcVdGV0dvdFNncTFEUlVlb3ByaGp4V01xT0JhN2tOc0Q4YkVGckdGZDhEQl9RQ0VuRzFrUDhMbC1TUUtJaDdidW5FSGlRRlowekJ5U01OVGpHMTFJ?oc=5",
+      "published": "Sat, 04 Oct 2025 07:00:00 GMT",
       "source": "On3 Recruiting"
     }
   ]
