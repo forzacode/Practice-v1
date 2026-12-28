@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T17:11:25.153209+00:00",
+  "last_updated": "2026-12-28T21:15:42.797603+00:00",
   "team": {
     "name": "Miami Hurricanes",
     "abbreviation": "MIA",
@@ -17,6 +17,38 @@
   },
   "news": [
     {
+      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
+      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
+      "published": "2026-12-28T19:25:35Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762850_1296x729_16-9.jpg"
+    },
+    {
+      "title": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
+      "summary": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
+      "url": "https://www.espn.com/video/clip/_/id/50901858/michael-irvin-delivers-inspirational-pep-talk-miami-faces-utah",
+      "published": "2026-12-28T17:41:38Z",
+      "source": "ESPN",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_121749635_3808351/ss_20261228_121749635_3808351.jpg"
+    },
+    {
+      "title": "Tracking the best available players planning to transfer",
+      "summary": "The transfer portal opens soon. We're tracking those that have announced their plans.",
+      "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
+      "published": "2026-12-28T03:36:03Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764648_608x342_16-9.jpg"
+    },
+    {
+      "title": "Betting buzz: Checking in on division future liabilities before NFL end game",
+      "summary": "The Giants, Vikings and Jaguars have created liabilities for sportsbooks.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads",
+      "published": "2026-12-28T01:48:13Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764801_1296x729_16-9.jpg"
+    },
+    {
       "title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
       "summary": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
       "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
@@ -31,22 +63,6 @@
       "published": "2026-12-27T03:48:38Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
-    },
-    {
-      "title": "Tracking the best available players planning to transfer",
-      "summary": "The transfer portal opens in two weeks. We're tracking those that have announced their plans.",
-      "url": "https://www.espn.com/college-football/story/_/id/50820621/transfer-portal-best-available-players",
-      "published": "2026-12-24T22:37:26Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763598_608x342_16-9.jpg"
-    },
-    {
-      "title": "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-      "summary": "Odds and FPI predictions for the quarterfinal round of the CFP.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/50848792/2026-college-football-playoff-quarterfinals-betting-lines",
-      "published": "2026-12-24T16:10:59Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762850_1296x729_16-9.jpg"
     },
     {
       "title": "2027 NFL draft rankings: Jordan Reid's top 50 prospects, scouting reports",
@@ -121,14 +137,6 @@
       "image": "https://a.espncdn.com/photo/2026/1218/ncf_connellys-awards_5x2.jpg"
     },
     {
-      "title": "Betting buzz: Late CFP, NFL overs cause chaos at sportsbooks",
-      "summary": "A flurry of points in the second half of two games on Saturday night had an enormous impact on sportsbooks.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/49466506/nfl-betting-buzz-odds-updates-line-moves-spreads",
-      "published": "2026-12-21T02:51:23Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762678_2_1296x729_16-9.jpg"
-    },
-    {
       "title": "2027 College Football Playoff National Championship odds",
       "summary": "Odds and futures to win the 2027 College Football Playoff National Championship.",
       "url": "https://www.espn.com/espn/betting/story/_/id/47664633/2027-college-football-playoff-national-championship-odds-futures",
@@ -151,14 +159,6 @@
       "published": "2026-12-20T18:00:46Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762376_1296x729_16-9.jpg"
-    },
-    {
-      "title": "Recapping Miami's breathtaking win",
-      "summary": "Andrea Adelson recaps Miami's win over Texas Tech in the College Football Playoff.",
-      "url": "https://www.espn.com/video/clip/_/id/50837853/recapping-miami-breathtaking-win",
-      "published": "2026-12-20T15:47:18Z",
-      "source": "ESPN",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/dm_261220_Miami_IA_9x16/dm_261220_Miami_IA_9x16.jpg"
     },
     {
       "title": "Patrick Mahomes leads top reactions to wild Texas Tech-Miami finish",
@@ -257,37 +257,82 @@
       "image": "https://a.espncdn.com/photo/2026/1209/r1757703_1296x729_16-9.jpg"
     },
     {
-      "title": "Miami football star Darian Mensah could be lured away from NFL Draft with new NIL offer - Yahoo Sports",
-      "summary": "Miami football star Darian Mensah could be lured away from NFL Draft with new NIL offer&nbsp;&nbsp;Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazNUVDQ5VHkwQmU1Q080RzVhS2NIZ193SjIza21FdEFfQWJOWDluSTNqYWlMVjVfVlZIcDM0X1BLamhNZUJ1VzFySTZyT1dKUkl1RHdEZVlrQ3RwWGp4YzhSal9JRTdGU0E1WjdlbTJLcjlhSEYtOTllaUNQRG5TaTAzS1ZVTkVDbU44d3dLeHplVnRWbk9RUTR1YVVlenV2?oc=5",
-      "published": "Sun, 27 Dec 2026 16:20:48 GMT",
+      "title": "Miami faces a $24 million reality check in its ambitious bid to keep Darian Mensah - Canes Warning",
+      "summary": "Miami faces a $24 million reality check in its ambitious bid to keep Darian Mensah&nbsp;&nbsp;Canes WarningMiami Football QB Gets News That Could Shake Up Eagles’ NFL Draft&nbsp;&nbsp;Heavy.comMiami QB Darian Mensah Gets Encouraging 2027 Update Ahead of Utah Game&nbsp;&nbsp;Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOXdueHZiQWhDRTh0M3oxLUNMWU5Xb3JuUEdhYm1ndndjM0ItME44a3ZFbElJOEVKQmxCXzg5SUcwa09yX0l2WHJtbVIzaWpJTm1rTWs0QzhzUTdvN25rWDllMmRtOExsZ2dMbHQtMEpGa0ZrWW5sY053d21lbE4wMXVHMDVYc0cwU0d4T2lxZF9GZlJFb25zaHRFZjFHWUdoT3UtNlhHZkdmdw?oc=5",
+      "published": "Mon, 28 Dec 2026 01:59:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "‘He’s an offensive genius’: Why Hurricanes believe Shannon Dawson will make a good head coach - Sun Sentinel",
-      "summary": "‘He’s an offensive genius’: Why Hurricanes believe Shannon Dawson will make a good head coach&nbsp;&nbsp;Sun Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nZWZHUC0xNVE0ZE1sdlA5TzJmTGx1VU9CTnhtVTlNdW5VcUptTUVjd19rTGFGZlFLbTVPc3RqenFXYWJkUTlJRWdzUVZxcmU4cGsyUU00elEtS2xUOWJyUzBJRQ?oc=5",
-      "published": "Sun, 27 Dec 2026 14:01:23 GMT",
+      "title": "Miami Hurricanes vs. Utah: Who Has the Offensive Edge at Each Position - On3",
+      "summary": "Miami Hurricanes vs. Utah: Who Has the Offensive Edge at Each Position&nbsp;&nbsp;On3Canes poised to get one of two notable players back from extended injury against Utah&nbsp;&nbsp;State of The UMiami's Rising Linebacker Continues To Take Advantage of Open Opportunities&nbsp;&nbsp;Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNlpWUUd4UkF5clhZOWVSZXBjWXdCOXpXM3BOZWFXamQ4WXlScjN1Y1ZHWFFRN3pJZkRHNEFRU3NDQlhLcnhkRUVBTmdncHQ4cjlmNXNLaUR6dUR2OGJndlVPTGkzTy1ZQVk4QVh2dmJKUXlkRXRYYjlLR3NYc2NJTVlfRnkteGtkdVJic0pOdnNDZjNNR1Fva1laMzA4RC11MWtEVVdwWTUwdVlKa3ZqdDl3LXo2WlFa?oc=5",
+      "published": "Mon, 28 Dec 2026 11:10:10 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Hurricanes’ Lofton, Barkate give reminder they can be relied upon in key moments - Yahoo Sports",
-      "summary": "Hurricanes’ Lofton, Barkate give reminder they can be relied upon in key moments&nbsp;&nbsp;Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMExFU2ZoOG5hRXpua0g4b0xvenpKUHlWbjM4ZVY1MGtScm9HWW04bWRzOUhoZWFvbnZPeWcwazdUOC1fQm84RUl4aTFWVXlQNUxsLTNBQlhwc2I3YXBudXBPUks3WFhtVmRKVXZsM1dDb29fbHBlN1cyZHRodVdCZkhsbFlzZHVaVzlRX3NKNGJ4U1pvNnVhbnlDXzROTDhUNTNnUU1aRDlYdGM?oc=5",
-      "published": "Sun, 27 Dec 2026 12:00:00 GMT",
+      "title": "Monday Afternoon Recruiter: Miami's success with Chicago prospects an easy sell on the trail - On3",
+      "summary": "Monday Afternoon Recruiter: Miami's success with Chicago prospects an easy sell on the trail&nbsp;&nbsp;On3",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUWJsdnRielBEM3ZYZEYwVHZodHFaeVY5WTNSUUhvTlZZYXNkSXpYcnl0VHVoNHYyUjVhZENjako1Qi1XcnIxcmdNZTBuWl9BMkFiLThBdWxkbDlLNWxPZlU1aURsMmJNMDBKelo0elFwX3lFREh5THprOTBEbWJnSFNjanpGM1l5bWI2U2FFVW0yUDN2VWdIR0Fnd2xlMlN2dnZhbGlxZDI4SU1mRFpwM0xLNDNVTVFtUlNBMWxkYXBHQnFXUkVNSHIyZmJKaEVVQjBNZWFn?oc=5",
+      "published": "Mon, 28 Dec 2026 17:00:25 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Miami vs Utah Fiesta Bowl Prediction: College Football Playoff - College Football News",
-      "summary": "Miami vs Utah Fiesta Bowl Prediction: College Football Playoff&nbsp;&nbsp;College Football NewsFive Players Who Could Make or Break the Miami Hurricanes’ Chances Against Utah&nbsp;&nbsp;On3How the No. 7 Miami Hurricanes Offense Matches Up Against No. 2 Utah Utes Defense&nbsp;&nbsp;Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNTVJeFZkaFEzUklNMXM3Z0RuMkZER3M5N19sTDJnTVV3OE92WFd1cWdhNjdNMm5zc0VPNzJuaGN0S3NwRVFSRVVmQ0pVMmFTTWx3VjZXc0l1MnF5OUFCZzRoN2tGc2hfMW5DMzVXUmprdmFURWRQaXhOdC1Fc0JKWDFVQUNhTTR6eER2ZThhRlRUQXRhVDA3Rm9hRzU1eENZSTcxNHZVZ2dINFFsaTFULV9OZFN3dw?oc=5",
-      "published": "Sun, 27 Dec 2026 08:49:23 GMT",
+      "title": "Notre Dame 31-24 Miami (Nov 7, 2026) Final Score - ESPN",
+      "summary": "Notre Dame 31-24 Miami (Nov 7, 2026) Final Score&nbsp;&nbsp;ESPN",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalhXVzhJZ3JzandGcktIMEU2QS1DNmtONXowMEtIRmNZbEZlbGQtRk43NTNFUDBmeFdqVl9LYjREQkVwYlo2ME02Q3BhWTVpTUYzeV9vaTZqdE94WmlRazRzU25HTlR0QTc3UXc1RE8ySkxjZ0RNblp5c1V0alpQdVhVTGM?oc=5",
+      "published": "Tue, 27 Jan 2026 00:07:09 GMT",
+      "source": "Google News",
+      "image": "",
+      "category": "news"
+    },
+    {
+      "title": "Miami overcomes Texas Tech, controversy to survive wild CFP first-round game - USA Today",
+      "summary": "Miami overcomes Texas Tech, controversy to survive wild CFP first-round game&nbsp;&nbsp;USA Today",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc3hzQnMxNzNrWmZSdlJaQnlMRFY0dkJRWlhhR3ZPcWJOMkZnS1ZqTGlBR0Nsd0IzRE1pYTRMejF6X0N1cS1WYTNMZG5rTXF1RjY2TXdySXBoVlE4YlJ3bTNoc1ZKVk44NzJocXZJZnFiSjhwa210cnMtMDhPeThUOTg1Q0swSlNtRC12X3VxNmxCOHlVNzY5c3M0SjJXVkthNTF0alZvRDRPbUpYbDlUQkY0cTM0MTgteXU3MHF6MDdKTTVYWXZqTVVsV3ZQYl9ZNEVIZUtCLVlwUXN6aGJYQXcwdUR2SWRkT3BOeU5yNkNnUQ?oc=5",
+      "published": "Sun, 20 Dec 2026 13:08:00 GMT",
+      "source": "Google News",
+      "image": "",
+      "category": "news"
+    },
+    {
+      "title": "‘NFL Teams Are Split on Darian Mensah’ — Ex-ESPN Star Reveals Why Executives Are Divided on Miami QB As Hurricanes Reportedly Prepare Big Offer To Return - Pro Football Network",
+      "summary": "‘NFL Teams Are Split on Darian Mensah’ — Ex-ESPN Star Reveals Why Executives Are Divided on Miami QB As Hurricanes Reportedly Prepare Big Offer To Return&nbsp;&nbsp;Pro Football Network",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFpDaVp4ZmxCb2MyQ045Ri1MZzdZZ0hldjJYaWdCZnJXalJYR0Q1aVNyenYzZnRxcncyallFZVctYVBZTS1yekNoM3dnMFh3OURkVk90aVRXTkVqVmdrc1BsVHJEdmlxaklkWjIyV25LMU5jbVdDcDlqVk9EbHpnLTBXMlpEM05hNlY3RzJKU3RZdTBnV1E?oc=5",
+      "published": "Mon, 28 Dec 2026 03:17:29 GMT",
+      "source": "Google News",
+      "image": "",
+      "category": "news"
+    },
+    {
+      "title": "Miami's transfer portal losses highlight a growing problem for CFP contenders - Canes Warning",
+      "summary": "Miami's transfer portal losses highlight a growing problem for CFP contenders&nbsp;&nbsp;Canes Warning",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORWk5eWUwTF83eVhTMXlFT3B3eHZ4aTRrLU9ubXlETmpfOFROY0luaFBxVG1QQU5DU3BXOWxPSzB1TVRFdG55cjlJVnBzYTVHNVlfZjRxMHJ1S3o1WG5aRXZWb2NkYUZ2dUtHdms3RENma0ZVM3hHdVlZcVdDalBSOC1pZWp5QWN5cVludDVlZ2x5bjlNaDZyWlJEWm5CMjlZc19Sdw?oc=5",
+      "published": "Mon, 28 Dec 2026 16:00:00 GMT",
+      "source": "Google News",
+      "image": "",
+      "category": "news"
+    },
+    {
+      "title": "The latest on Miami’s Josh Moore, OJ Frederique, Javian Mallory before Fiesta Bowl - Miami Herald",
+      "summary": "The latest on Miami’s Josh Moore, OJ Frederique, Javian Mallory before Fiesta Bowl&nbsp;&nbsp;Miami Herald",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ0tXWmw1V1p3MzFuRkxkRHFsemg4bDlqVEM3R1EwOE8xcm0yZmlCR3hQcmh2cVdhM29wcXpyaVJlRXh5QnVjQndTZWlSTkl0b1FEZmdhYk1UVkhQX1VFc0FJUUdGdEtTMkJla1lwRWNuNkRvTWVZYXFOU2l3R19nekpLa0lTeV9IMUVLb0hLdVRJUdIBkgFBVV95cUxPRzNSNmdheDFOdHBRLWo2c1BPa1VEcDVMcVo3M2hLNDFpdzI2TjlUMEpIVEo2Y3JOVkhOaDRCdGNiSW53MG9pYWVWNGR0WFBxNTNlNnM5NHJJX25CQXlWZE5FajdJN0JYeHJXZHQ2b1JQYUh3YjlqMDJxLUplaTRpc24xeDVCclFhTUhaQTZXcmREdw?oc=5",
+      "published": "Mon, 28 Dec 2026 01:13:12 GMT",
+      "source": "Google News",
+      "image": "",
+      "category": "news"
+    },
+    {
+      "title": "Miami's 16-year-old phenom A'mir Sears is pushing the boundaries of college football - Canes Warning",
+      "summary": "Miami's 16-year-old phenom A'mir Sears is pushing the boundaries of college football&nbsp;&nbsp;Canes Warning",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZV9qRHhDaEUxeHk2eTJFQnRQSWlVNDBjajlnNHRSNmozWWFQQlFVYnJteENJd1dFZUU1UFFvX0xnR2pDSE9abE0zcUN0LURTS2Y1UjJOTm5xRE9MVjNCa1VjQ1VoQ3I4MFlZc3U0WGhhaFREclA0UEpPR3hvcWppT1lodXItMjB2OEU2LWgyanBxMzdkZjEtbG1ZSXotNG02X1ZLUW1OMUFQSVZrNnc?oc=5",
+      "published": "Sun, 27 Dec 2026 20:35:11 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
@@ -296,52 +341,7 @@
       "title": "Portal DL Tracker: Why the Miami Hurricanes Need a Proven Edge Rusher and Help Inside - On3",
       "summary": "Portal DL Tracker: Why the Miami Hurricanes Need a Proven Edge Rusher and Help Inside&nbsp;&nbsp;On3",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORHh6bFJfR2g0MUgxMk5EMnlFcnBsNGtjU0otNVlNTWFHTjJiakhHVDk0ejdQdlAzckNtMGtnaVRFVzRoNFBhQTAzM0xSWlBLWWE3ZHZreUtLMzJzNkUzaElKLVdiaWVLZUN5amdudUwwejAtNk8zZl9CTVZaLUxiNWxLRzMzbzlJMVVMM1RWZFJic0RtSnpRTDdqRzlVQ0tmU0Nabl80aV9qSFFpYjItRTJ3U2o0V0syS05ISndKYVo4ckNNRGJwVlVEc2FVdw?oc=5",
-      "published": "Sun, 27 Dec 2026 11:06:08 GMT",
-      "source": "Google News",
-      "image": "",
-      "category": "news"
-    },
-    {
-      "title": "Miami may be catching Devon Dampier and Wayshawn Parker at the worst possible time - Canes Warning",
-      "summary": "Miami may be catching Devon Dampier and Wayshawn Parker at the worst possible time&nbsp;&nbsp;Canes Warning",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWFtSzJsQ05rak9RSkR3V3RWbW5oUVhwT0tCUHk2cUNJUTdCR19TWTgxX3IwQ3Nhak1fMUJxQ0FaS1EzZVhFcXRodUUzWnpJaWZfQzFkZ2pVcVBRQzZldnE3VXBlM2pMcVdnUzR2bVpPS09TVGE4YWN2TjdrZ2lCcmRDSkQ1OFM5TGRHbDh3R0dmblpVUGExOG4wN1BYa1JDY0Eyb2ZKMEdFMVk?oc=5",
-      "published": "Sun, 27 Dec 2026 00:30:00 GMT",
-      "source": "Google News",
-      "image": "",
-      "category": "news"
-    },
-    {
-      "title": "Miami 52-23 Pittsburgh (Oct 24, 2026) Final Score - ESPN",
-      "summary": "Miami 52-23 Pittsburgh (Oct 24, 2026) Final Score&nbsp;&nbsp;ESPN",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsYURtN3lJTktieHhZZE5IZkVHWGV1OG05cmZmbkpzbDIzY2Q1ZElJTlhEdTBEWGFYV3VZNUltVUducmFVMENDSmw5ZUtFSzhwb24xSHUtTTJCdHR4NU0tbFctOUt1ZGVmRDhOSzlVcE83MzJQZWNPOF8zX3g?oc=5",
-      "published": "Tue, 27 Jan 2026 00:07:10 GMT",
-      "source": "Google News",
-      "image": "",
-      "category": "news"
-    },
-    {
-      "title": "Miami Hurricanes Football Christmas Wishlist: Transfer portal edition - 247Sports",
-      "summary": "Miami Hurricanes Football Christmas Wishlist: Transfer portal edition&nbsp;&nbsp;247Sports",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMllObDVZVDNwZEV0bFRjTTFNdUFTdm9WcklncExBNjVKUlR0Ynp4OUphWFVWSFlkQlpObE1OaHdmVFFOZ0N5Zk1md01EaWFDNTlGRFgteFp0ZFpVaWdfZGEwOWl1U1ZoOGM5SGsycVpNTmFseVNqVVZjNzRkVGYxZHItQlU2TmI4ZnNZZE1PMmhsOGdBSWFBWV9RXzNCQnZJNjlrY1FVSEs5ZUxQZmIta19vNjVOdHpCNFV4ZkQwSmM?oc=5",
-      "published": "Fri, 25 Dec 2026 12:43:00 GMT",
-      "source": "Google News",
-      "image": "",
-      "category": "news"
-    },
-    {
-      "title": "Miami hasn’t been perfect. But it’s doing what matters: Finding ways to win - Miami Herald",
-      "summary": "Miami hasn’t been perfect. But it’s doing what matters: Finding ways to win&nbsp;&nbsp;Miami Herald",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONEJoX2ZNc3Z0ckwyZElURVQ4YnRIbURHdzZ1S3ozQmdIN0pZYXJoUUJHeGdNZnA4QTRJTkhTU3FPb01yeHhFNjk1d3k0ZWNlYWdBZ3pkdEUtY2lxVWs1VHRIc1hfeDV2OXdHcjQ2SXpBQlJjdG5ZZFFGREI1bkVrMk5rTmFLWF9QOVJqSjZMdDlSQdIBkgFBVV95cUxOZnZFa2Y1emktakY0RV9DWmg5MndoTWRCOU1UMUR3TE5nLWpjTUhGMHpCV0owbzlxZmRsQ0swdEl4M05iSk1qRGJOblQ0dGpjUnpXMXJhcURSOU1rdWxaWl9JTnF6QXpiWlhxN2Q3RU50OEJFdlExWUdfdk5NS0tlRVpwTmtJYWYzblhOVFhMXzdQdw?oc=5",
-      "published": "Sat, 26 Dec 2026 16:38:00 GMT",
-      "source": "Google News",
-      "image": "",
-      "category": "news"
-    },
-    {
-      "title": "College football analyst removes powerhouse team from title contention during CFP - Lyndy's Sports Annuals",
-      "summary": "College football analyst removes powerhouse team from title contention during CFP&nbsp;&nbsp;Lyndy's Sports Annuals",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMDkxQUZOZGxJX1Z2a0tJSDN1OUUtMHIzbUNvaExXTzV5MU1wRzRndE9BLWk4eVAyYWxLdzFzQ2o0VUZwVllaR0hiVjlhN2JIVW1xWTZkNnZtRlZOeWZjOWtBZFdwcjV4ck9leU5fampuUklhYXRwVi1ZS0psTGNYWE9BblA1RlBMNGpkaXB1TUFnZTM0aXhadDZJYlRON0RsczFLVVM3YjBqUjdvVzFkbFM4cUFnUk5jbF90WTE2dTFfVlQyTlF3QlBJdUo3VWZKVmhwbUM4dw?oc=5",
-      "published": "Thu, 24 Dec 2026 20:17:00 GMT",
+      "published": "Sun, 27 Dec 2026 11:09:13 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
@@ -2463,10 +2463,10 @@
   },
   "recruiting": [
     {
-      "title": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class - On3",
-      "summary": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class&nbsp;&nbsp;On3",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXRKbWhwTG41aDVKZmVmd2paS2hwdDk3TmMyVXZBOVBhR05BdWZBZ2N3QzQ5ZW1kdUJSZ1d0X19fM29FZVZlRzNmaURIeUtEV2NMRmdHbXVnelZLRVphR05PYV94M1FuUDcxQldmX0FJUHNwXzFqelRsN2VDM0ttd0xFY3pVb3VGTVkwVTkxVWRpVEVoUXJxUkNMbUd4OWxxTUxzVjV4SjFqTGVKdlY2YjdjVmYxVWlEYlAtZ2d5V2VpQUhjbTNSaUprdEhqLXM?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "title": "Meet The Commits: Miami continuing to build nation's No. 1 ranked recruiting class - On3",
+      "summary": "Meet The Commits: Miami continuing to build nation's No. 1 ranked recruiting class&nbsp;&nbsp;On3",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbzhFR3N1Zm9Xd19saHdCWjBSMkJocGoyU21hbmY4VTBBekI0OFM4bnRDSUM2Z0RnUlVNRE9uOW5xRWNzU2ZHMmF1bm5RMFkzaFNtR0gzREdnVXJkTnhQdVlyUUtpUy1lS01sOVFxamhpTTIwSUpFbDUwWUFpLWFKWDBCdEFZSjEzUUFFLVJoRjNhRFZUWE15MVhobVBpekZXWlJXWHJYdmNKcE5sQVE2RUFZVVpNclV0bTAyMC1lLTJja2ZYYWFr?oc=5",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
       "source": "Rivals Recruiting"
     },
     {
@@ -2540,24 +2540,31 @@
       "source": "On3 Recruiting"
     },
     {
-      "title": "Five-star EDGE DJ Jacobs commits to Miami: No. 1 recruit flips from Ohio State before Signing Day - 247Sports",
-      "summary": "Five-star EDGE DJ Jacobs commits to Miami: No. 1 recruit flips from Ohio State before Signing Day&nbsp;&nbsp;247Sports",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRUJYWm9XUzA3ZkpGajZBTEFHczBQVWozX2RJMnVVQUdSaEVpMS1aMEVZYWZ2cTlpSVRxUDZYTmVxSlhjNHJKMTlSeUQtajFGTVBiZVZubklpMlNHYl9ERXNHY3p3UFBBR1QtY1FpVTRiQTRPQWlXaE85STlPTmgyOXNyRHI4YWVx?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "title": "DJ Jacobs, 5-star edge rusher, flips to Miami from Ohio State - The New York Times",
+      "summary": "DJ Jacobs, 5-star edge rusher, flips to Miami from Ohio State&nbsp;&nbsp;The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0lGMW5iR2p1ejdhcDZ6bWNVY0ZaTEtvcXJiVWRXMzl0ZFEzWmpGSV9RV01tT3dMQndJS3daX0dwMk1WVmtxaUthV2s0UkMxY1UyUDdyNkJMVUdSenBiMGVkdTBmTFhIYU9yMnkyY0dDdEVwZjlLdmo2MkFuVEtfaA?oc=5",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
       "source": "On3 Recruiting"
     },
     {
-      "title": "Will the Miami Hurricanes Flip Five-Star Recruit Since Decommitment? - roundtable.io",
-      "summary": "Will the Miami Hurricanes Flip Five-Star Recruit Since Decommitment?&nbsp;&nbsp;roundtable.io",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRVdWWWVZQlQ2Um5GdURvU1FnX1l5V3ZLdWVNVFQ1NkU3Z2c4U3R3YXFuNmhHVzlIU2Jrd2c2eG11RWE1eHlmX1EyVFdmb2RQOFQ4LUJqb3JIcFVEUVRpRmhPNExfcUQ1Zm1XVjNuSFByRzl4RDhqbU1PeExncG5NU3piUm10XzJUVWFhX2l6anhsSHB5S0kzSDYySmMweXhJSWpNTEpzZmFvTm1zVUVRTm5R?oc=5",
-      "published": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "title": "Did NIL really 'level the playing field' in recruiting? The answer is more complicated than you think - Fox News",
+      "summary": "Did NIL really 'level the playing field' in recruiting? The answer is more complicated than you think&nbsp;&nbsp;Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN0x5eEU5LU1oOVpDcXM5RDU5eENsUEY3QXZMQ1dEX3B5WkY2MUVfcmFDVWZYc2s0WThlOVg2a1czWEMtZ0Q5Y3EtcDJqU2wwZlY0MENNWGJET2VITkxpNjNLbXRXemQ0MkpXV0JJTE5MYk9Tdk4yS3B1M2gtVEpjaW9uWjZFMjJicXpFclEzZ1JhZDhrUjhKajFlN05FOG94N3pNSFlNaWFXV0JuSUpJZkNvQjVpeV9UeWE4QWNFaTg?oc=5",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
       "source": "On3 Recruiting"
     },
     {
-      "title": "Five-star EDGE DJ Jacobs, 2027's No. 1 recruit, decommits from Ohio State - 247Sports",
-      "summary": "Five-star EDGE DJ Jacobs, 2027's No. 1 recruit, decommits from Ohio State&nbsp;&nbsp;247Sports",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbzNkQVJwdTZMTjV0Y2hJNktkbjB4UDZ2LVNUUGxCM0tXOXpoYlZVNm9LSE5jd3JlcW54WDdEQnoxcE5fdmhJc0h5dk9pRzZBRWJ2WUtPSGhxYzItWTdBc0p3RWJpQVJYZ013Nk1wSDBKeU50TUUwNE00ZEdtTUFHSDdoUG40LWlVdmVINXV3?oc=5",
-      "published": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "title": "The latest: Where things stand with 5-star OT Mark Matthews after decommitment from Texas A&M - 247Sports",
+      "summary": "The latest: Where things stand with 5-star OT Mark Matthews after decommitment from Texas A&amp;M&nbsp;&nbsp;247Sports",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHphek5rd0dmNEltVUsyNUdraUF2R0pMY09YdW1ZM0tScmZraHFqbmU5Z2p6S0tUeFJvWHVDbjdmemVvUFd5Qk8tdXhuckVkTDdPSkVmVlV5Szg4cVl4MDF5Tlp4MUxLcmlRejVoamlQWlZNcTRjNl9jNzVxOG1zV1dUWTlLRzV6X2o0VG1Hall6MWFwOXphTkgtRF9uT0pER19UYTNfUXE5OU5RMW9yR2l5Yw?oc=5",
+      "published": "Sun, 08 Nov 2026 08:00:00 GMT",
+      "source": "On3 Recruiting"
+    },
+    {
+      "title": "Four-star Texas A&M commit flips to Miami Hurricanes - Aggies Wire",
+      "summary": "Four-star Texas A&amp;M commit flips to Miami Hurricanes&nbsp;&nbsp;Aggies Wire",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWlzblBmM0dMa19Ga1U0UDRILVB3ODlMcXdjNUJpY3RTMmFMV1ZRbXNZRlFWa0pJampXdjR2NjQ0ekFLcXZGcXJrck1TMl94aGU1aGlPME9aenNjRm9yQ2JmYlZfSWFsZVdQZmpWdHd3WDNHQm55bWpSb3hVWjY5cmNsclN2SGR3NXVFOVh5MEdWZEZ4bS1zcVpWV2E3ejdpOURvOGQxaDlRYW5tTzBTTy1uRlYxc0NQNFFqSDZHNGtMWGQxMjMtMXZvbUF0Tm5LOVM2ZFcyTjItMzZ5eFN3YmRiR3BtRmN4ZGc?oc=5",
+      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
       "source": "On3 Recruiting"
     },
     {
@@ -2575,13 +2582,6 @@
       "source": "On3 Recruiting"
     },
     {
-      "title": "Miami Hurricanes Add Two New Talents to No. 1 Ranked 2027 Recruiting Class - roundtable.io",
-      "summary": "Miami Hurricanes Add Two New Talents to No. 1 Ranked 2027 Recruiting Class&nbsp;&nbsp;roundtable.io",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSzVETHlobUw4VXhTSGlucmFhMVYxNGFhbkdsa1oxNGNtN2lKWklUUm9YRktuZEc0eWhIaHFjSy1USGhHRzcxVkwzakl0WEVHMktSRDNYdUlBYlluUzYxNHlPTENXbkp0UldQZEN4OW1udUJxQi1KelVHM1ZqSUQwQm1PSEVvLXA1aWNoWERfLWd5a2hXNTRTbzg2RmZQQ2N3eU1yUGVLX3U1d2QxSDdKMkxuMndXWURoS2c?oc=5",
-      "published": "Sun, 15 Nov 2026 08:00:00 GMT",
-      "source": "On3 Recruiting"
-    },
-    {
       "title": "Jeremiah Dent's four recruiting suitors to watch after 2027 RB's Arkansas decommitment - 247Sports",
       "summary": "Jeremiah Dent's four recruiting suitors to watch after 2027 RB's Arkansas decommitment&nbsp;&nbsp;247Sports",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeTNZQXY5eURJcmpVcFZKOUVDWjAwMUpRRzFKbXhDM1VOSUp4b3FDX0QwcEpJVWQ1NWhDQXQ1UTV0QWtsSVhvOWlTX3JLV3NOSVE3MG5pSEJ5S1MxVGk2VFJnS1pNVmJ2QjVLQXNtX21zVmNjYV9TSzh5THotX3Y2Z2NEbDNULTBjT25QTmZPSVNMMm00b3ZSVnhUZzl0NGw5M3gtd1MxaVoxYlpobnNuQk9n?oc=5",
@@ -2589,17 +2589,17 @@
       "source": "On3 Recruiting"
     },
     {
-      "title": "DJ Jacobs, 5-star edge rusher, flips to Miami from Ohio State - The New York Times",
-      "summary": "DJ Jacobs, 5-star edge rusher, flips to Miami from Ohio State&nbsp;&nbsp;The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0lGMW5iR2p1ejdhcDZ6bWNVY0ZaTEtvcXJiVWRXMzl0ZFEzWmpGSV9RV01tT3dMQndJS3daX0dwMk1WVmtxaUthV2s0UkMxY1UyUDdyNkJMVUdSenBiMGVkdTBmTFhIYU9yMnkyY0dDdEVwZjlLdmo2MkFuVEtfaA?oc=5",
-      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "title": "Miami Hurricanes Baseball Flipped SEC Outfield Commit for 2026 Recruiting Class - roundtable.io",
+      "summary": "Miami Hurricanes Baseball Flipped SEC Outfield Commit for 2026 Recruiting Class&nbsp;&nbsp;roundtable.io",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQS05bEptQ3doTXVkWDN2NlBDcFhhSzBOVW1ETy15MGJ5M3FsUjBJdkZFaXp3bmVZQ0JGYnJrcy1iemk4c0I2a3RQNG9kanpvaFY4OGdmcHVKSHQzM0dhdDlSVF9lV0F5aFM0b1hEMHBGcktiSUVSTFVOdUdzeXZBR1JFMmt1QXdPUXA1Q21KZ2Rhand0dUZGZm5KUWRaTWlQVUdiRS1US2xuZXZVZTRoSWV6cUxIV2VwSkE5OWt0aUlyUQ?oc=5",
+      "published": "Sat, 18 Jul 2026 07:00:00 GMT",
       "source": "On3 Recruiting"
     },
     {
-      "title": "Did NIL really 'level the playing field' in recruiting? The answer is more complicated than you think - Fox News",
-      "summary": "Did NIL really 'level the playing field' in recruiting? The answer is more complicated than you think&nbsp;&nbsp;Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNN0x5eEU5LU1oOVpDcXM5RDU5eENsUEY3QXZMQ1dEX3B5WkY2MUVfcmFDVWZYc2s0WThlOVg2a1czWEMtZ0Q5Y3EtcDJqU2wwZlY0MENNWGJET2VITkxpNjNLbXRXemQ0MkpXV0JJTE5MYk9Tdk4yS3B1M2gtVEpjaW9uWjZFMjJicXpFclEzZ1JhZDhrUjhKajFlN05FOG94N3pNSFlNaWFXV0JuSUpJZkNvQjVpeV9UeWE4QWNFaTg?oc=5",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "title": "VIP Notes: What happened with Miami and Top OL commit Jatori Williams? - 247Sports",
+      "summary": "VIP Notes: What happened with Miami and Top OL commit Jatori Williams?&nbsp;&nbsp;247Sports",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUmZIUGpIc29CRnBXUmNJM3VfdXpOZ080bEpjS2otYUlkZ2VQZXFER0ItOTBEdV9MRU5VX1JtVi1iM2ZzSi15WkI3S1EzNlNXSjdVd1dURENvazlBWkhTUGlKcnZtUjlqQnlvWmpWQ01uZVl3Q0JsMjFxNWpId0E3T0VLR0NmWjU0YnRuZ0h4TXVXLWNrX1hKZVRPbGpOdEZHb1otX0wtYXI1bERrQWd2bkJta0oxWnpaTmZzT2Mwa2xnUE9sSVRLNF9SYWJJU1lZZklNdUMyekVkZ0N4T1RMWk9ZbEI?oc=5",
+      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
       "source": "On3 Recruiting"
     }
   ]
