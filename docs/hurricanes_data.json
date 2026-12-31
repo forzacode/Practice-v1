@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T22:39:55.968596+00:00",
+  "last_updated": "2026-12-31T18:19:00.009467+00:00",
   "team": {
     "name": "Miami Hurricanes",
     "abbreviation": "MIA",
@@ -17,10 +17,50 @@
   },
   "news": [
     {
+      "title": "Cristobal pointing to bright future for Miami program, despite loss",
+      "summary": "Andrea Adelson breaks down how Miami reacted after their CFP quarterfinals loss to Utah.",
+      "url": "https://www.espn.com/video/clip/_/id/50929515/cristobal-pointing-bright-future-miami-program-loss",
+      "published": "2026-12-31T15:39:29Z",
+      "source": "ESPN",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/dm_261231_Miami_loses_IA/dm_261231_Miami_loses_IA.jpg"
+    },
+    {
+      "title": "Does Utah have a legit shot to win the National Title?",
+      "summary": "Does Utah have a legit shot to win the National Title?",
+      "url": "https://www.espn.com/video/clip/_/id/50928962/does-utah-legit-shot-win-national-title",
+      "published": "2026-12-31T14:23:33Z",
+      "source": "ESPN",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1231/ss_20261231_085039126_3812149543/ss_20261231_085039126_3812149543.jpg"
+    },
+    {
+      "title": "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+      "summary": "A BCS buster as a Utah player in 2004, Morgan Scalley became the first first-year FBS coach to win 14 games as the Utes beat Miami in the CFP quarterfinals.",
+      "url": "https://www.espn.com/college-football/story/_/id/50927494/morgan-scalley-leads-utah-miami-cfp-semifinals",
+      "published": "2026-12-31T07:30:20Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765965_2_600x400_3-2.jpg"
+    },
+    {
+      "title": "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come",
+      "summary": "Miami coach Mario Cristobal grew emotional after a 35-18 CFP loss to Utah, saying there was pain now but \"plenty of great days in the future to come.\"",
+      "url": "https://www.espn.com/college-football/story/_/id/50927376/mario-cristobal-cfp-exit-hurts-miami-future-bright",
+      "published": "2026-12-31T06:50:30Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765969_600x600_1-1.jpg"
+    },
+    {
+      "title": "How every CFP quarterfinal was won and what comes next",
+      "summary": "The quarterfinals present underdogs, stylistic battles and star QBs. Here's how they're playing out.",
+      "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
+      "published": "2026-12-31T13:33:48Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765959_608x342_16-9.jpg"
+    },
+    {
       "title": "2026 CFP, bowl game picks: We predicted the score of every game",
       "summary": "With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.",
       "url": "https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions",
-      "published": "2026-12-30T20:05:55Z",
+      "published": "2026-12-31T04:34:54Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756598_2_608x342_16-9.jpg"
     },
@@ -28,9 +68,57 @@
       "title": "2026 College Football Playoff and bowl game schedule: When and where to watch",
       "summary": "The official bowl schedule is here! Over the course of six weeks, 37 bowl games and 11 CFP games will be played.",
       "url": "https://www.espn.com/college-football/story/_/page/CFPBowls26/2026-college-football-playoff-bowl-schedule-48-games",
-      "published": "2026-12-30T20:07:36Z",
+      "published": "2026-12-31T04:33:49Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756454_608x342_16-9.jpg"
+    },
+    {
+      "title": "Utah borrows Miami's 'It's all about the U' mantra in postgame troll",
+      "summary": "The Utes took their battle for bragging rights with the Hurricanes to social media after their Fiesta Bowl win.",
+      "url": "https://www.espn.com/college-football/story/_/id/50926509/utah-utes-miami-hurricanes-fiesta-bowl-real-u-troll",
+      "published": "2026-12-31T04:49:05Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765958_608x342_16-9.jpg"
+    },
+    {
+      "title": "Dampier accounts for 3 TDs, No. 2 Utah beats No. 6 Miami 35-18 to reach CFP semifinals",
+      "summary": "— Devon Dampier spent the first half of the Fiesta Bowl caught in the eye of a Hurricane, unable to see or run his way out.",
+      "url": "http://www.espn.com/ncf/recap?gameId=401874299",
+      "published": "2026-12-31T05:47:47Z",
+      "source": "ESPN",
+      "image": "https://s.espncdn.com/stitcher/sports/football/college-football/events/401874299.png?templateId=espn.applewatch.awayhome.1"
+    },
+    {
+      "title": "Utah overcomes slow start, tops Miami in CFP quarterfinal",
+      "summary": "Devon Dampier accounted for three second-half touchdowns as No. 2 Utah advanced to the CFP semifinals with a win over No. 7 Miami on Wednesday in the Fiesta Bowl.",
+      "url": "https://www.espn.com/college-football/story/_/id/50926819/utah-overcomes-slow-start-tops-miami-cfp-quarterfinals",
+      "published": "2026-12-31T04:43:24Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765949_600x400_3-2.jpg"
+    },
+    {
+      "title": "Utah takes down Miami to win Fiesta Bowl, advance in CFP",
+      "summary": "Utah takes down Miami to win Fiesta Bowl, advance in CFP",
+      "url": "https://www.espn.com/video/clip/_/id/50926817/utah-takes-miami-win-fiesta-bowl-advance-cfp",
+      "published": "2026-12-31T04:34:18Z",
+      "source": "ESPN",
+      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/4f1e3d538d324f16a24cfce159c932111413/4f1e3d538d324f16a24cfce159c932111413.jpg"
+    },
+    {
+      "title": "2026 CFP quarterfinals: What's next for Miami?",
+      "summary": "As the CFP quarterfinals cut eight teams down to four, we look at what's next for each eliminated team.",
+      "url": "https://www.espn.com/college-football/story/_/id/50925815/2026-college-football-playoff-quarterfinals-elimination-teams",
+      "published": "2026-12-31T04:46:37Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765947_608x342_16-9.jpg"
+    },
+    {
+      "title": "CFP quarterfinals live: Highlights, top players and analysis",
+      "summary": "The final eight teams face off for their shot to keep playing for a national title.",
+      "url": "https://www.espn.com/college-football/story/_/id/50911590/cfp-quarterfinals-live",
+      "published": "2026-12-31T04:19:34Z",
+      "source": "ESPN",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765957_608x342_16-9.jpg"
     },
     {
       "title": "Tracking the best available players planning to transfer",
@@ -55,14 +143,6 @@
       "published": "2026-12-30T15:22:58Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1229/r1765413_608x342_16-9.jpg"
-    },
-    {
-      "title": "Can Darian Mensah carry Miami past Utah?",
-      "summary": "Can Darian Mensah carry Miami past Utah?",
-      "url": "https://www.espn.com/video/clip/_/id/50919785/can-darian-mensah-carry-miami-utah",
-      "published": "2026-12-30T14:06:40Z",
-      "source": "ESPN",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1230/ss_20261230_085801347_3810724/ss_20261230_085801347_3810724.jpg"
     },
     {
       "title": "Miami running backs Fletcher, Mallory 'full go' for Fiesta Bowl",
@@ -105,28 +185,12 @@
       "image": "https://a.espncdn.com/photo/2026/1228/r1765079_608x342_16-9.jpg"
     },
     {
-      "title": "CFP quarters' big spreads, Heisman finalists and more. Here's how they play out",
-      "summary": "Two huge underdogs, two Heisman finalists, a soggy Rose Bowl. There's a lot to see with the final eight teams.",
-      "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
-      "published": "2026-12-29T17:19:07Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1229/r1765217_2_608x342_16-9.jpg"
-    },
-    {
       "title": "Picks, predictions and best bets for every CFP quarterfinal game",
       "summary": "Let's break down the numbers behind every quarterfinal game of the CFP, plus a prediction for each one.",
       "url": "https://www.espn.com/espn/betting/story/_/id/50901268/college-football-playoff-quarterfinals-bets-predictions-odds",
       "published": "2026-12-29T11:41:07Z",
       "source": "ESPN",
       "image": "https://a.espncdn.com/photo/2026/1228/r1764978_1296x729_16-9.jpg"
-    },
-    {
-      "title": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
-      "summary": "Michael Irvin delivers inspirational pep talk to Miami before it faces Utah",
-      "url": "https://www.espn.com/video/clip/_/id/50901858/michael-irvin-delivers-inspirational-pep-talk-miami-faces-utah",
-      "published": "2026-12-28T17:41:38Z",
-      "source": "ESPN",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_121749635_3808351/ss_20261228_121749635_3808351.jpg"
     },
     {
       "title": "Betting buzz: Checking in on division future liabilities before NFL end game",
@@ -177,14 +241,6 @@
       "image": "https://a.espncdn.com/photo/2026/1218/ncf_best-endings-2000s_16x9.jpg"
     },
     {
-      "title": "Why Stephen A. is worried about Miami's national title chances",
-      "summary": "Why Stephen A. is worried about Miami's national title chances",
-      "url": "https://www.espn.com/video/clip/_/id/50848968/why-stephen-worried-miami-national-title-chances",
-      "published": "2026-12-21T21:10:50Z",
-      "source": "ESPN",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1221/ss_20261221_111315626_3801692/ss_20261221_111315626_3801692.jpg"
-    },
-    {
       "title": "Mario Cristobal expects Miami's Mark Fletcher Jr., Javian Mallory to play vs. Utah",
       "summary": "Miami coach Mario Cristobal said he expects running backs Mark Fletcher Jr. and Javian Mallory to play against Utah in the College Football Playoff quarterfinals.",
       "url": "https://www.espn.com/college-football/story/_/id/50848195/miami-mark-fletcher-jr-javian-mallory-expected-play-vs-utah",
@@ -201,147 +257,91 @@
       "image": "https://a.espncdn.com/photo/2026/1221/r1762633_608x342_16-9.jpg"
     },
     {
-      "title": "Connelly's alternative awards for the 2026 college football season",
-      "summary": "The major awards have been distributed, but Bill Connelly has his own hardware to hand out.",
-      "url": "https://www.espn.com/college-football/story/_/id/50839495/connelly-alternative-awards-2026-college-football",
-      "published": "2026-12-22T12:04:43Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1218/ncf_connellys-awards_5x2.jpg"
-    },
-    {
-      "title": "2027 College Football Playoff National Championship odds",
-      "summary": "Odds and futures to win the 2027 College Football Playoff National Championship.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/47664633/2027-college-football-playoff-national-championship-odds-futures",
-      "published": "2026-12-20T18:10:45Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762403_1296x729_16-9.jpg"
-    },
-    {
-      "title": "2026 college football SP+ rankings for all 138 FBS teams",
-      "summary": "The updated SP+ rankings, plus strength of schedule and résumé SP+, after this weekend's results.",
-      "url": "https://www.espn.com/college-football/story/_/id/49868647/2026-college-football-sp+-rankings-all-138-fbs-teams",
-      "published": "2026-12-20T17:26:36Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762391_608x342_16-9.jpg"
-    },
-    {
-      "title": "Georgia, Notre Dame, Texas, Miami favored in CFP quarterfinals",
-      "summary": "Georgia and Notre Dame are favored in CFP quarterfinals along with lower-seeded Texas and Miami, which won first-round matchups Saturday.",
-      "url": "https://www.espn.com/college-football/story/_/id/50838316/georgia-notre-dame-texas-miami-favored-cfp-quarters",
-      "published": "2026-12-20T18:00:46Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762376_1296x729_16-9.jpg"
-    },
-    {
-      "title": "Patrick Mahomes leads top reactions to wild Texas Tech-Miami finish",
-      "summary": "The Red Raider alum and diehard fan expressed his disappointment via emoji after his squad came up short in an instant classic.",
-      "url": "https://www.espn.com/college-football/story/_/id/50835236/texas-tech-miami-social-reaction-patrick-mahomes",
-      "published": "2026-12-20T06:42:26Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762251_608x342_16-9.jpg"
-    },
-    {
-      "title": "College Football Playoff 2026: Previewing every quarterfinal matchup",
-      "summary": "Previewing every quarterfinal matchup, including players to watch and how every team can win.",
-      "url": "https://www.espn.com/college-football/story/_/id/50822341/2026-playoff-quarterfinal-first-look-preview",
-      "published": "2026-12-21T14:46:55Z",
-      "source": "ESPN",
-      "image": "https://a.espncdn.com/photo/2026/1219/CFP-Bracket-2026-Miami-16x9_1296x729.png"
-    },
-    {
-      "title": "Texas Tech vs. Miami: Game Highlights",
-      "summary": "Texas Tech vs. Miami: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50835084/game-highlights",
-      "published": "2026-12-21T21:14:27Z",
-      "source": "ESPN",
-      "image": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/99b9caaefdec402f9b22377d1235a40536/99b9caaefdec402f9b22377d1235a40536.jpg"
-    },
-    {
-      "title": "Utah vs. Miami expert predictions: Can Miami spoil unbeaten Utah’s CFP debut? - The New York Times",
-      "summary": "Utah vs. Miami expert predictions: Can Miami spoil unbeaten Utah’s CFP debut?&nbsp;&nbsp;The New York TimesUndefeated Utah Utes face Miami Hurricanes in Vrbo Fiesta Bowl college football playoff clash | OutKick&nbsp;&nbsp;Fox NewsMiami vs. Utah Prediction: Heisman Finalists Darian Mensah and Devon Dampier Set for Fiesta Bowl Shootout&nbsp;&nbsp;Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjNZZzlfVmc0c2lWZnZkYU82SUNKQ3hVQWJwNm5NamV3NmZ1UDFfYnVIeW85NThfdzRGVG85S1M1UDAxX0hZd3I3S1JVZkhScERiVGxIbUpJYVJFaW44ZC1hRHd3NnQwcGVBcHN1UE1zNGRPRGhVNzVlaWk4Y1lyNnVvYlk2aERIN2EzUXRkck1SRVNJQllHWjVn?oc=5",
-      "published": "Wed, 30 Dec 2026 13:52:01 GMT",
+      "title": "Utah overpowers Miami: Utes book spot in CFP semifinals with Fiesta Bowl win over Hurricanes - CBS Sports",
+      "summary": "Utah overpowers Miami: Utes book spot in CFP semifinals with Fiesta Bowl win over Hurricanes&nbsp;&nbsp;CBS SportsMiami vs. Utah live updates: College Football Playoff Fiesta Bowl score, predictions, odds and latest - The Athletic&nbsp;&nbsp;The New York TimesAlarming Mario Cristobal Stat Emerges After Miami’s CFP Loss to Utah&nbsp;&nbsp;Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGpDX29yWTNnN0hpS1g1UlRXVzFydV8wcDR6UjY2bjA0Zm5uZTNmQy1fLTVQTUdPMWZvRkVGb1ZxU1ZsUlVzcF9uX1Nld0ttTTMwUVhpaV9uTVVyb3ZLQUZ0WFdKSHBmdzlBTUhnRVlqSENjMVpCM1RQYXkwOEktNUQ3c0tCZ2NSa21abGRVTUVia1NMTHIySjBvTDM3Wnh0TzJDVjFac1R3M0R4UTZVYjdKX2JhRFZNNnA4TEpYUzFhMW5GLWliZHlWeWc?oc=5",
+      "published": "Thu, 31 Dec 2026 04:35:37 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Hurricanes reunited with Cardinals QB Carson Beck in Arizona for Fiesta Bowl - Sun Sentinel",
-      "summary": "Hurricanes reunited with Cardinals QB Carson Beck in Arizona for Fiesta Bowl&nbsp;&nbsp;Sun Sentinel",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMWlHV1Q2UmFpLUdVaFI5NmZjRlBVWEs5ekI2T2U1ZldwZk1NRE5wVFI4VWRUbG1SMXFWZGdWbm1YSVdwblBISHJqbnIxSGhNY2o3d040UWw4OXhUa3ZiMDRzcDRkNVU2R01ldTB0dFpuWmJtSGEyc0VPQ3VJeWpxaGF1dU5VZGhpN1NhaXEyRGVJR0p0bHJLMDNWNk91czdqRjRXWlVYcTRJS0dMd3hFMGt1amJiZDJ6?oc=5",
-      "published": "Wed, 30 Dec 2026 20:01:39 GMT",
+      "title": "Should Miami Hurricanes Star RB Mark Fletcher Jr. Consider Fifth-Year Eligibility? - Yahoo Sports",
+      "summary": "Should Miami Hurricanes Star RB Mark Fletcher Jr. Consider Fifth-Year Eligibility?&nbsp;&nbsp;Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVlDZ1NUb1VxQWFSQlh0UEk3bGdJRmNnazF0Q3BXLW9QeHBMMTZvWEdOMGZoNE5GdDJjOUJxTGxDTEcxQ3ZubzZoTDBYWHhiaWRNcWRPcDNxRWswa19SVkMxLXRvWThZemRPT3o4TVEwYk9EWEt4X2N4SXloLWFxTUlVUzJJeGpCcUtVZ0QwVlUtcGJTdnJfeGN3OA?oc=5",
+      "published": "Thu, 31 Dec 2026 17:15:06 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Miami Hurricanes QB Darian Mensah says he might wait until 2028 to enter the draft - NBC Sports",
-      "summary": "Miami Hurricanes QB Darian Mensah says he might wait until 2028 to enter the draft&nbsp;&nbsp;NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOUloR3hCNWRMWmhyWHdlU19oRzRRdXFpUEw4WEcxeE05ZXFNR3dWd2ttLWJndDdLN3FuUjl4UDNrU1dkenJZamNlWi1QakdxR1pBVFF0Qlc3Wjd0WE9OdGwwd3R0MjZQN2EtbjFEdXg5dXA3M0g4bWJvck5Ga2V5OU11SC10T1VhRFdna244VVFNMTdEakg1S2xuUERpYW45VHlaWHpRQlAxVkJrb0MxQ3kybDFQb2pIZ0FmUFJGTnVYQzMzdnBqOE9lbkFmekMyZVE5dC1UcmNmR3J1?oc=5",
-      "published": "Wed, 30 Dec 2026 08:51:35 GMT",
+      "title": "The notable stats that defined the Miami Hurricanes’ 2026 football season - Miami Herald",
+      "summary": "The notable stats that defined the Miami Hurricanes’ 2026 football season&nbsp;&nbsp;Miami Herald",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYXJNd0g1QmxsYnNxSTZXbmE5OFlDSG93WlZkX01HN24wdFVVWHBQdEh2LUcwUjBoRmU3U3BBemVtSTd6V0dGWWFOa1NBZmh6QWpUeTBKNHNKb0I0OTlRU2oxWDZlSG9sSHpLSFd4RFpiQ2c3N01ZcVh4ZlFXVUJESk9FMkswWEpwVXJ6UjlLWUozd9IBkgFBVV95cUxQaW54NXAtUXlIaVJlVjlmRnBPVlV1bm56Y004RnBydzUwQXhRMGZDWGVMWFE0YVljNUt1WjZlSnYzZHlsTHlGa3dsakpBOW9PaFM1d010SHNEMUZqdVdBOVk4RHEzN3h4SXAwLWppU3RUb2lVSHEyTG8yQm1kLXhjb0pEcXBMSGgyNWV0Tjd6bDE2Zw?oc=5",
+      "published": "Thu, 31 Dec 2026 17:11:03 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Miami football rumors: 1 potential Darian Mensah replacement if he leaves for NFL, but there’s an Oklahoma twist - Yahoo Sports",
-      "summary": "Miami football rumors: 1 potential Darian Mensah replacement if he leaves for NFL, but there’s an Oklahoma twist&nbsp;&nbsp;Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVhNY0ZxR2lMSTVlcE5QeDllSHJVTzdYUTBSRDZNTEoxdnBRUWhKY00tQ0Rnd3hBTDJpbWFEbFhYdlJlbHdLcEQxZ1ppLVdteGRERDEwTTZ0SFNXdFVLMWFUbkNPZVVKaC1PemZHSXdVVjZpU0NyTGliSnhOaFhzX1VqZDNad193ZXlDOE5IUkVhZmRmbUZtb2hNbmRzWVdu?oc=5",
-      "published": "Wed, 30 Dec 2026 19:02:14 GMT",
+      "title": "College football's highest-paid player hints he will reject NFL Draft - Daily Mail",
+      "summary": "College football's highest-paid player hints he will reject NFL Draft&nbsp;&nbsp;Daily Mail",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTd6U2RpM200OTRhTXRGcTV0OVI5ckpHMnZPVmtQS0MwYVFrcllxc0xRY2VZbFFkQnhjN0VOQjk5LWUxajU0cHhkd2hzeUpBR2lyWHJCbDUyN1Fra0x3R3ZkMGJHdnp2eEk0YjhRa2NTcVBIbmJja1FPaVpOQmx5TVpGcTJTT0E2LUJZRm5lcDluWE01STFjQmRQZk5DY0R6b3c?oc=5",
+      "published": "Thu, 31 Dec 2026 15:44:19 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "What the University of Miami's $1 billion financial gain means for Hurricanes football - Canes Warning",
-      "summary": "What the University of Miami's $1 billion financial gain means for Hurricanes football&nbsp;&nbsp;Canes Warning",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGxaSEttWTZTUk1HcXJKUUF6YzJ3OE05QS1xX2VtM2NpMk9CN0Ezdld1bkVHQk5KNjJNcEI5ZjF2SWpkOTd0RTM4ZlZIRi02eVFPcGZkNlRnMHh4SDhZaENyUXlBU2tieUpVQmhSTUdTMDFMX3FRWllycklpeWlFald5M05RSXVXMmtMUm9oMmkydVQ4dnF0OG82dGk3V25US3FuNDVWUi15TjVxQTlJ?oc=5",
-      "published": "Tue, 29 Dec 2026 22:30:00 GMT",
+      "title": "Miami (FL) vs. Utah - Final Score - December 30, 2026 - FOX Sports",
+      "summary": "Miami (FL) vs. Utah - Final Score - December 30, 2026&nbsp;&nbsp;FOX Sports",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSk04SEVqYk4wYWdocDhXQkltWlFrTG5OZnZ5OGJRZDhhbndkTnhzamtBcEozSHlyREhuV0Z3T19ISmFqb0FKVVROMW1XVTdxSnVJWWFqM2dZZHlFU29IbW1Rc1JIZmpCT2ZNZjhmZUFsYXJoNnhxSjRuSkJyVlVlSmwxMHJqVVBuQTNLWW9vR0p6MlZiRUJWVzQzS2ZCNEVObktNN0xzVjU4RGpxU3JHZk9tMlp1OWNHYnlwN2RmUkQ2WXVMa19aNzJnODFIenVKeVE?oc=5",
+      "published": "Wed, 30 Dec 2026 08:00:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Inside the significance of Miami getting starting WR Josh Moore back for the Fiesta Bowl - 247Sports",
-      "summary": "Inside the significance of Miami getting starting WR Josh Moore back for the Fiesta Bowl&nbsp;&nbsp;247Sports",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVENQb3U1Zl9jbFZhRG1qRTJ0YWJUVFBHLU4tWllsenpjUGUtNXNQWk1iTjFWaW1uZDJST1lvd0NQclFtQ3hVeTJzZUFsX0I1WUQtREtrMlN0bDBkbmEzYUdWajJhUGE0WS1PVHdpQkgxbHdiNXNETlJ3cUROV3UzOVZyeF9rR0dLNFlld1FHVlpvV2JrcUZlTTVwNW93UkNzR3F0VlF3RlRVU1NySHd0SzgzMGJQeTQzbGN2eDdNMVdQOE5nQ2lfMHdXUy1XbGpSWW5RUUxqNWhxWXZfZlhfZUlNb19hNlpwaVcyckttOUI0TmoyUXktdEpjbw?oc=5",
-      "published": "Tue, 29 Dec 2026 19:37:00 GMT",
+      "title": "College Football Playoff: Live updates, schedule, scores for the quarterfinals - NCAA.com",
+      "summary": "College Football Playoff: Live updates, schedule, scores for the quarterfinals&nbsp;&nbsp;NCAA.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamVFSVN5RVA0LUxPUkF6bTZOWWJDY01acHhiNG1UOWRGbGIzRXJaZ01mb0xRTGZJYUl3ZkdwdkZBakg1SlZOSHdpbVJNNjZoSTc4Z0ZPMm5waDRucU9CU0ZtVURraFFXWGRwa1BTektWcVAxX3ZIRlh6OUhLd0xYUURhZnJRZ1hlUmNLZnpBdjBaVm04bk9odEVsZWhrZHRWdzRFaXB0eW52eVFsNHZBUDBYQi0?oc=5",
+      "published": "Thu, 31 Dec 2026 04:24:59 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Miami's Veterans Continue To Pass on Wisdom As New Young Talent Rises in the CFP - Sports Illustrated",
-      "summary": "Miami's Veterans Continue To Pass on Wisdom As New Young Talent Rises in the CFP&nbsp;&nbsp;Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOENEXzROOXZ1QXhtNmxyRG9vWG4zZjl4dXJkWjhFX1pOZmx0VDFRd3ZmV0hBY0k0ZVVqUi16cGRNcExXTXJIOWREMmd6Zk0tdkNER1B3OTVoV05zaTY1dTNIVWVkbGptRTVZb09zZDRCUjVpdFpZTTZadGJKenhrODB3SnZLOXZIekphSFVWQi1hNUthMU5XRDQtYU9UbkUwWkEwNEpxQQ?oc=5",
-      "published": "Wed, 30 Dec 2026 18:04:58 GMT",
+      "title": "What's next for Miami? Hurricanes enter pivotal offseason facing QB questions after CFP collapse - CBS Sports",
+      "summary": "What's next for Miami? Hurricanes enter pivotal offseason facing QB questions after CFP collapse&nbsp;&nbsp;CBS Sports",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdE5NR20xcVZsT3RuUmNWZ0xvOGItbEhSWWJTdHlJMGNlOUphQjhTUkJzYXBMLVFQY19rWkpFVG1xVGJGbWhyRXpKekJUbWJjeldxUHAtZmVfME1DVnlVMzI4Y0l3STBlbzhibDlmTm9XNG1NVzBKc3JILVN2VkZhLWFjb0Z5SzB5RkZJczBCMkZlTWRBaDcwM3J1N0hoMU4tX3c?oc=5",
+      "published": "Thu, 31 Dec 2026 04:39:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Utah vs. Miami Playoff Showdown Pits Contrasting NIL Rebels - Sportico.com",
-      "summary": "Utah vs. Miami Playoff Showdown Pits Contrasting NIL Rebels&nbsp;&nbsp;Sportico.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR2dZblIxUmlSZGJ3bHRqSVgtWG1BQVctVThCZTczbGlBajM3ckhHLUE3SWZtUmFRdy1ERUVielp1dEZnamQ4Z18tUmhyZVJPOE1ZTlJDQ2JCTmtTUk9SX2VMeDI5MXdmOXA1RmJ1d0NRdnQ0NXhVX0IyRHYwME1rcVA0YTU1VVJ4Y21oVk1xT25qOV9EaExIcmE2NnMySThzZWJGUVRVWTh4SXZZTVEtYWtn?oc=5",
-      "published": "Wed, 30 Dec 2026 17:01:34 GMT",
+      "title": "Miami losing in the Fiesta Bowl shows Malachi Toney doesn't hold a candle to Jeremiah Smith - Scarlet and Game",
+      "summary": "Miami losing in the Fiesta Bowl shows Malachi Toney doesn't hold a candle to Jeremiah Smith&nbsp;&nbsp;Scarlet and Game",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWXpnLXo4LXloYzhjUWJ6OXowVXRiUkU2TDE1cHY0SWZTaVJvaUN6c3dGSllnYnVsaUxmS3loclZkUGdkTWloZEt4UUZCbVZUMmhidEFaQmN6eUs3LUJBaXV0MTVIRWNPZVFLMklYV0NyaDF1YVRsZVFIcU4xYmZuX3p1RmljTFR1X0p4Q3JsZS1raGpTQ0gxZnJmd0d5UXRoSTVfSktZVGgzeHAwTlp1dWgyTFdPVGVPRmc?oc=5",
+      "published": "Thu, 31 Dec 2026 12:00:04 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Fiesta Bowl Pits Two QBs Built for College Football’s Pay-to-Stay Era - Front Office Sports",
-      "summary": "Fiesta Bowl Pits Two QBs Built for College Football’s Pay-to-Stay Era&nbsp;&nbsp;Front Office Sports",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbzlMdHV5RE5ielA3LXctemF5dk1lMnV0eHVvcHBQckZWQ1A1OGJCOUJ4cXo1ZVZaWmZ4S0dXc3k0UVBFWnZjeVVtVV9tX3VPenNjZnJxOTdkYWNvR0dfZmgwTS1iYlNZV0lXOHNpR2VSOW9ILTNGaGVQcUN6NFd4OXd0WEZtS3RrTUI5NGdKb0tENlk5eHpqREl2ZU5nRDExRzRPcmQ3UFplZU0?oc=5",
-      "published": "Wed, 30 Dec 2026 19:00:34 GMT",
+      "title": "Anyone wishing that Miami fires Mario Cristobal is completely wasting their time - Canes Warning",
+      "summary": "Anyone wishing that Miami fires Mario Cristobal is completely wasting their time&nbsp;&nbsp;Canes Warning",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM3oyU2pkN1U4c0huZjVZVUpWYUVXOUlZd09rS3JqWjJPM19fTE9hQmczRTMxaWZGXzU2eGFlcUV6QWUzZmxkUUhWWFNPTHJwTGhCRVZ1RzI0UW9PaWNoMkRfcU1OUGs0ZnRVQ2V4cUdwdXVFekFhcm9WRTFGVm9hSFdIQzVpdW94MW1kNnc1YXZueFRMOHRfU2hUUzRlZV9CY0NuQQ?oc=5",
+      "published": "Thu, 31 Dec 2026 04:48:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
     },
     {
-      "title": "Notre Dame 31-24 Miami (Nov 7, 2026) Final Score - ESPN",
-      "summary": "Notre Dame 31-24 Miami (Nov 7, 2026) Final Score&nbsp;&nbsp;ESPN",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalhXVzhJZ3JzandGcktIMEU2QS1DNmtONXowMEtIRmNZbEZlbGQtRk43NTNFUDBmeFdqVl9LYjREQkVwYlo2ME02Q3BhWTVpTUYzeV9vaTZqdE94WmlRazRzU25HTlR0QTc3UXc1RE8ySkxjZ0RNblp5c1V0alpQdVhVTGM?oc=5",
-      "published": "Tue, 27 Jan 2026 00:07:09 GMT",
+      "title": "What college football games are on today? When do Miami Hurricanes play next? - The Palm Beach Post",
+      "summary": "What college football games are on today? When do Miami Hurricanes play next?&nbsp;&nbsp;The Palm Beach Post",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORGtuenU2SkNfdzBMTkpwMHpuWjlLbTEzR2hzNzhZUi14X1lFTmxjb3R3NlVfZV9ERFE0TTdmUFhxeUFKbnR5RVB6ajFTVjZSTHRLSEw0U2NiZUNVRXVtU0l6WlV2NHcya0h5QWlxSE5LOHo3NFphem0yOWxzaVlvOU5oQl84REZ0ZG1IaXp5enAxY0hJZE1SbEhrZFN6ZTJHOVhWbmtYczlkWFl6aDU2QVRoaVkwSDlwWXgtS0hhandCLWZCQ0tURXBoM2NZZw?oc=5",
+      "published": "Thu, 31 Dec 2026 17:10:00 GMT",
       "source": "Google News",
       "image": "",
       "category": "news"
@@ -391,11 +391,17 @@
       "home_away": "away",
       "venue": "State Farm Stadium",
       "city": "Glendale",
-      "result": "",
-      "miami_score": "",
-      "opp_score": "",
-      "status": "STATUS_SCHEDULED",
-      "status_detail": "Wed, December 30th at 7:30 PM EST",
+      "result": "L",
+      "miami_score": {
+        "value": 18.0,
+        "displayValue": "18"
+      },
+      "opp_score": {
+        "value": 35.0,
+        "displayValue": "35"
+      },
+      "status": "STATUS_FINAL",
+      "status_detail": "Final",
       "neutral_site": true,
       "conference_game": false,
       "tv": ""
@@ -404,23 +410,23 @@
   "stats": {
     "passing": {
       "completionPct": {
-        "display": "75.9",
-        "value": 75.9,
+        "display": "76.0",
+        "value": 76.0,
         "rank": ""
       },
       "completions": {
-        "display": "385",
-        "value": 385.0,
+        "display": "418",
+        "value": 418.0,
         "rank": ""
       },
       "interceptionPct": {
-        "display": "1.00",
-        "value": 1.0,
+        "display": "1.10",
+        "value": 1.1,
         "rank": ""
       },
       "interceptions": {
-        "display": "5",
-        "value": 5.0,
+        "display": "6",
+        "value": 6.0,
         "rank": ""
       },
       "longPassing": {
@@ -429,53 +435,53 @@
         "rank": ""
       },
       "netPassingYards": {
-        "display": "4,564",
-        "value": 4564.0,
+        "display": "4,840",
+        "value": 4840.0,
         "rank": ""
       },
       "netPassingYardsPerGame": {
-        "display": "326.0",
-        "value": 326.0,
+        "display": "322.7",
+        "value": 322.66666,
         "rank": ""
       },
       "passingAttempts": {
-        "display": "507",
-        "value": 507.0,
+        "display": "550",
+        "value": 550.0,
         "rank": ""
       },
       "passingTouchdownPct": {
-        "display": "8.10",
-        "value": 8.1,
+        "display": "7.60",
+        "value": 7.6,
         "rank": ""
       },
       "passingTouchdowns": {
-        "display": "41",
-        "value": 41.0,
+        "display": "42",
+        "value": 42.0,
         "rank": ""
       },
       "QBRating": {
-        "display": "176.2",
-        "value": 176.18639,
+        "display": "172.9",
+        "value": 172.92,
         "rank": ""
       },
       "sacks": {
-        "display": "21",
-        "value": 21.0,
+        "display": "24",
+        "value": 24.0,
         "rank": ""
       },
       "sackYardsLost": {
-        "display": "136",
-        "value": 136.0,
+        "display": "159",
+        "value": 159.0,
         "rank": ""
       },
       "yardsPerPassAttempt": {
-        "display": "9.0",
-        "value": 9.0,
+        "display": "8.8",
+        "value": 8.8,
         "rank": ""
       },
       "passingYards": {
-        "display": "4,564",
-        "value": 4564.0,
+        "display": "4,840",
+        "value": 4840.0,
         "rank": ""
       },
       "passingFumblesLost": {
@@ -484,60 +490,60 @@
         "rank": ""
       },
       "teamGamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "yardsPerGame": {
-        "display": "489.1",
-        "value": 489.1,
+        "display": "479.1",
+        "value": 479.1,
         "rank": ""
       },
       "totalPointsPerGame": {
-        "display": "41.4",
-        "value": 41.43,
+        "display": "39.9",
+        "value": 39.87,
         "rank": ""
       },
       "totalPoints": {
-        "display": "580",
-        "value": 580.0,
+        "display": "598",
+        "value": 598.0,
         "rank": ""
       },
       "totalTouchdowns": {
-        "display": "75",
-        "value": 75.0,
+        "display": "77",
+        "value": 77.0,
         "rank": ""
       },
       "passingYardsPerGame": {
-        "display": "326.0",
-        "value": 326.0,
+        "display": "322.7",
+        "value": 322.7,
         "rank": ""
       },
       "completionAttempts": {
-        "display": "385-507",
+        "display": "418-550",
         "value": "",
         "rank": ""
       },
       "sacksYardsLost": {
-        "display": "21-136",
+        "display": "24-159",
         "value": "",
         "rank": ""
       }
     },
     "rushing": {
       "rushingAttempts": {
-        "display": "491",
-        "value": 491.0,
+        "display": "513",
+        "value": 513.0,
         "rank": ""
       },
       "rushingYards": {
-        "display": "2,284",
-        "value": 2284.0,
+        "display": "2,346",
+        "value": 2346.0,
         "rank": ""
       },
       "yardsPerRushAttempt": {
-        "display": "4.7",
-        "value": 4.7,
+        "display": "4.6",
+        "value": 4.6,
         "rank": ""
       },
       "longRushing": {
@@ -551,13 +557,13 @@
         "rank": ""
       },
       "rushingTouchdowns": {
-        "display": "33",
-        "value": 33.0,
+        "display": "34",
+        "value": 34.0,
         "rank": ""
       },
       "rushingYardsPerGame": {
-        "display": "163.1",
-        "value": 163.1,
+        "display": "156.4",
+        "value": 156.4,
         "rank": ""
       },
       "rushingFumbles": {
@@ -571,45 +577,45 @@
         "rank": ""
       },
       "rushingFirstDowns": {
-        "display": "120",
-        "value": 120.0,
+        "display": "124",
+        "value": 124.0,
         "rank": ""
       },
       "teamGamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "totalYards": {
-        "display": "6,848",
-        "value": 6848.0,
+        "display": "7,186",
+        "value": 7186.0,
         "rank": ""
       },
       "totalOffensivePlays": {
-        "display": "1019",
-        "value": 1019.0,
+        "display": "1087",
+        "value": 1087.0,
         "rank": ""
       },
       "totalPointsPerGame": {
-        "display": "41.4",
-        "value": 41.43,
+        "display": "39.9",
+        "value": 39.87,
         "rank": ""
       },
       "totalPoints": {
-        "display": "580",
-        "value": 580.0,
+        "display": "598",
+        "value": 598.0,
         "rank": ""
       },
       "totalTouchdowns": {
-        "display": "75",
-        "value": 75.0,
+        "display": "77",
+        "value": 77.0,
         "rank": ""
       }
     },
     "receiving": {
       "receptions": {
-        "display": "385",
-        "value": 385.0,
+        "display": "418",
+        "value": 418.0,
         "rank": ""
       },
       "receivingTargets": {
@@ -618,13 +624,13 @@
         "rank": ""
       },
       "receivingYards": {
-        "display": "4,564",
-        "value": 4564.0,
+        "display": "4,840",
+        "value": 4840.0,
         "rank": ""
       },
       "receivingTouchdowns": {
-        "display": "41",
-        "value": 41.0,
+        "display": "42",
+        "value": 42.0,
         "rank": ""
       },
       "longReception": {
@@ -638,8 +644,8 @@
         "rank": ""
       },
       "receivingYardsPerGame": {
-        "display": "326.0",
-        "value": 326.0,
+        "display": "322.7",
+        "value": 322.67,
         "rank": ""
       },
       "receivingFumbles": {
@@ -658,70 +664,70 @@
         "rank": ""
       },
       "receivingFirstDowns": {
-        "display": "224",
-        "value": 224.0,
+        "display": "237",
+        "value": 237.0,
         "rank": ""
       },
       "teamGamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "yardsPerReception": {
-        "display": "11.9",
-        "value": 11.9,
+        "display": "11.6",
+        "value": 11.6,
         "rank": ""
       },
       "totalPointsPerGame": {
-        "display": "41.4",
-        "value": 41.43,
+        "display": "39.9",
+        "value": 39.87,
         "rank": ""
       },
       "totalPoints": {
-        "display": "580",
-        "value": 580.0,
+        "display": "598",
+        "value": 598.0,
         "rank": ""
       },
       "totalTouchdowns": {
-        "display": "75",
-        "value": 75.0,
+        "display": "77",
+        "value": 77.0,
         "rank": ""
       }
     },
     "miscellaneous": {
       "firstDowns": {
-        "display": "371",
-        "value": 371.0,
+        "display": "389",
+        "value": 389.0,
         "rank": ""
       },
       "firstDownsRushing": {
-        "display": "120",
-        "value": 120.0,
+        "display": "124",
+        "value": 124.0,
         "rank": ""
       },
       "firstDownsPassing": {
-        "display": "224",
-        "value": 224.0,
+        "display": "237",
+        "value": 237.0,
         "rank": ""
       },
       "firstDownsPenalty": {
-        "display": "26",
-        "value": 26.0,
+        "display": "27",
+        "value": 27.0,
         "rank": ""
       },
       "thirdDownConvs": {
-        "display": "88",
-        "value": 88.0,
+        "display": "95",
+        "value": 95.0,
         "rank": ""
       },
       "thirdDownAttempts": {
-        "display": "171",
-        "value": 171.0,
+        "display": "186",
+        "value": 186.0,
         "rank": ""
       },
       "thirdDownConvPct": {
-        "display": "51.46",
-        "value": 51.46199,
+        "display": "51.08",
+        "value": 51.075268,
         "rank": ""
       },
       "fourthDownConvs": {
@@ -730,28 +736,28 @@
         "rank": ""
       },
       "fourthDownAttempts": {
-        "display": "24",
-        "value": 24.0,
+        "display": "26",
+        "value": 26.0,
         "rank": ""
       },
       "fourthDownConvPct": {
-        "display": "54.17",
-        "value": 54.166668,
+        "display": "50.00",
+        "value": 50.0,
         "rank": ""
       },
       "totalPenalties": {
-        "display": "88",
-        "value": 88.0,
+        "display": "97",
+        "value": 97.0,
         "rank": ""
       },
       "totalPenaltyYards": {
-        "display": "754",
-        "value": 754.0,
+        "display": "835",
+        "value": 835.0,
         "rank": ""
       },
       "possessionTimeSeconds": {
-        "display": "28149",
-        "value": 28149.0,
+        "display": "29945",
+        "value": 29945.0,
         "rank": ""
       },
       "redzoneFieldGoalPct": {
@@ -775,18 +781,18 @@
         "rank": ""
       },
       "totalTakeaways": {
-        "display": "11",
-        "value": 11.0,
+        "display": "13",
+        "value": 13.0,
         "rank": ""
       },
       "totalGiveaways": {
-        "display": "8",
-        "value": 8.0,
+        "display": "9",
+        "value": 9.0,
         "rank": ""
       },
       "turnOverDifferential": {
-        "display": "3",
-        "value": 3.0,
+        "display": "4",
+        "value": 4.0,
         "rank": ""
       },
       "fumblesLost": {
@@ -795,55 +801,55 @@
         "rank": ""
       },
       "thirdDownEff": {
-        "display": "88-171",
+        "display": "95-186",
         "value": "",
         "rank": ""
       },
       "fourthDownEff": {
-        "display": "13-24",
+        "display": "13-26",
         "value": "",
         "rank": ""
       },
       "totalPenaltiesYards": {
-        "display": "88-754",
+        "display": "97-835",
         "value": "",
         "rank": ""
       }
     },
     "defensive": {
       "soloTackles": {
-        "display": "439",
-        "value": 439.0,
+        "display": "466",
+        "value": 466.0,
         "rank": ""
       },
       "assistTackles": {
-        "display": "326",
-        "value": 326.0,
+        "display": "358",
+        "value": 358.0,
         "rank": ""
       },
       "totalTackles": {
-        "display": "765",
-        "value": 765.0,
+        "display": "824",
+        "value": 824.0,
         "rank": ""
       },
       "sacks": {
-        "display": "38",
-        "value": 38.0,
+        "display": "40",
+        "value": 40.0,
         "rank": ""
       },
       "sackYards": {
-        "display": "235",
-        "value": 235.0,
+        "display": "247",
+        "value": 247.0,
         "rank": ""
       },
       "stuffs": {
-        "display": "100",
-        "value": 100.0,
+        "display": "109",
+        "value": 109.0,
         "rank": ""
       },
       "passesDefended": {
-        "display": "40",
-        "value": 40.0,
+        "display": "41",
+        "value": 41.0,
         "rank": ""
       },
       "avgInterceptionYards": {
@@ -867,13 +873,13 @@
         "rank": ""
       },
       "tacklesForLoss": {
-        "display": "98",
-        "value": 98.0,
+        "display": "107",
+        "value": 107.0,
         "rank": ""
       },
       "teamGamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       }
     },
@@ -906,13 +912,13 @@
         "rank": ""
       },
       "fumblesForced": {
-        "display": "6",
-        "value": 6.0,
+        "display": "8",
+        "value": 8.0,
         "rank": ""
       },
       "fumblesRecovered": {
-        "display": "6",
-        "value": 6.0,
+        "display": "7",
+        "value": 7.0,
         "rank": ""
       },
       "fumblesTouchdowns": {
@@ -921,8 +927,8 @@
         "rank": ""
       },
       "gamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "fumblesAndLost": {
@@ -998,8 +1004,8 @@
         "rank": ""
       },
       "teamGamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "totalPuntReturnsYards": {
@@ -1010,18 +1016,18 @@
     },
     "kicking": {
       "fieldGoalsMade": {
-        "display": "17",
-        "value": 17.0,
-        "rank": ""
-      },
-      "fieldGoalAttempts": {
         "display": "18",
         "value": 18.0,
         "rank": ""
       },
+      "fieldGoalAttempts": {
+        "display": "19",
+        "value": 19.0,
+        "rank": ""
+      },
       "fieldGoalPct": {
-        "display": "94.4",
-        "value": 94.44444,
+        "display": "94.7",
+        "value": 94.73685,
         "rank": ""
       },
       "longFieldGoalMade": {
@@ -1040,8 +1046,8 @@
         "rank": ""
       },
       "fieldGoalAttempts30_39": {
-        "display": "5",
-        "value": 5.0,
+        "display": "6",
+        "value": 6.0,
         "rank": ""
       },
       "fieldGoalAttempts40_49": {
@@ -1055,13 +1061,13 @@
         "rank": ""
       },
       "extraPointsMade": {
-        "display": "71",
-        "value": 71.0,
+        "display": "72",
+        "value": 72.0,
         "rank": ""
       },
       "extraPointAttempts": {
-        "display": "71",
-        "value": 71.0,
+        "display": "72",
+        "value": 72.0,
         "rank": ""
       },
       "extraPointPct": {
@@ -1080,8 +1086,8 @@
         "rank": ""
       },
       "fieldGoalsMade30_39": {
-        "display": "5",
-        "value": 5.0,
+        "display": "6",
+        "value": 6.0,
         "rank": ""
       },
       "fieldGoalsMade40_49": {
@@ -1095,18 +1101,18 @@
         "rank": ""
       },
       "totalKickingPoints": {
-        "display": "122",
-        "value": 122.0,
+        "display": "126",
+        "value": 126.0,
         "rank": ""
       },
       "teamGamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "touchbackPct": {
         "display": "88",
-        "value": 88.0,
+        "value": 88.46153,
         "rank": ""
       },
       "avgKickoffReturnYards": {
@@ -1130,20 +1136,20 @@
         "rank": ""
       },
       "totalGoalsVsAttemps": {
-        "display": "17-18",
+        "display": "18-19",
         "value": "",
         "rank": ""
       }
     },
     "punting": {
       "punts": {
-        "display": "37",
-        "value": 37.0,
+        "display": "41",
+        "value": 41.0,
         "rank": ""
       },
       "puntYards": {
-        "display": "1,622",
-        "value": 1622.0,
+        "display": "1,802",
+        "value": 1802.0,
         "rank": ""
       },
       "longPunt": {
@@ -1152,13 +1158,13 @@
         "rank": ""
       },
       "grossAvgPuntYards": {
-        "display": "43.8",
-        "value": 43.837837,
+        "display": "44.0",
+        "value": 43.951218,
         "rank": ""
       },
       "netAvgPuntYards": {
-        "display": "43.8",
-        "value": 43.837837,
+        "display": "44.0",
+        "value": 43.951218,
         "rank": ""
       },
       "puntsBlocked": {
@@ -1167,8 +1173,8 @@
         "rank": ""
       },
       "puntsInside20": {
-        "display": "13",
-        "value": 13.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "touchbacks": {
@@ -1177,13 +1183,13 @@
         "rank": ""
       },
       "fairCatches": {
-        "display": "18",
-        "value": 18.0,
+        "display": "20",
+        "value": 20.0,
         "rank": ""
       },
       "puntReturns": {
-        "display": "11",
-        "value": 11.0,
+        "display": "12",
+        "value": 12.0,
         "rank": ""
       },
       "puntReturnYards": {
@@ -1197,25 +1203,25 @@
         "rank": ""
       },
       "teamGamesPlayed": {
-        "display": "14",
-        "value": 14.0,
+        "display": "15",
+        "value": 15.0,
         "rank": ""
       },
       "totalPuntsYards": {
-        "display": "37-1,622",
+        "display": "41-1,802",
         "value": "",
         "rank": ""
       }
     },
     "scoring": {
       "rushingTouchdowns": {
-        "display": "33",
-        "value": 33.0,
+        "display": "34",
+        "value": 34.0,
         "rank": ""
       },
       "receivingTouchdowns": {
-        "display": "41",
-        "value": 41.0,
+        "display": "42",
+        "value": 42.0,
         "rank": ""
       },
       "returnTouchdowns": {
@@ -1224,33 +1230,33 @@
         "rank": ""
       },
       "totalTouchdowns": {
-        "display": "74",
-        "value": 74.0,
+        "display": "76",
+        "value": 76.0,
         "rank": ""
       },
       "fieldGoals": {
-        "display": "17",
-        "value": 17.0,
+        "display": "18",
+        "value": 18.0,
         "rank": ""
       },
       "kickExtraPoints": {
-        "display": "71",
-        "value": 71.0,
+        "display": "72",
+        "value": 72.0,
         "rank": ""
       },
       "totalTwoPointConvs": {
-        "display": "3",
-        "value": 3.0,
+        "display": "4",
+        "value": 4.0,
         "rank": ""
       },
       "totalPoints": {
-        "display": "580",
-        "value": 580.0,
+        "display": "598",
+        "value": 598.0,
         "rank": ""
       },
       "totalPointsPerGame": {
-        "display": "41.4",
-        "value": 41.429,
+        "display": "39.9",
+        "value": 39.867,
         "rank": ""
       }
     }
@@ -2484,10 +2490,10 @@
       "source": "Rivals Recruiting"
     },
     {
-      "title": "Meet The Commits: Miami boasts No. 1 recruiting class in the country - On3",
-      "summary": "Meet The Commits: Miami boasts No. 1 recruiting class in the country&nbsp;&nbsp;On3",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRzNYdk5sQXdrUXZ5MGhiaFVzNTBWcVh1c2NBdDd5c2hfZEpOY3NlaHNoRXAwUXpCYkxsUzRtQ0FtaThlR3QxMW41VEJub09ZS2ZqcDJqYllCQUxyUm81ZmZyQVpVSlBlYkxBWVJTbko2SWg4aHRlTngweWl3ZjdQYjc1azdZZXgxNUpOQzhqdmUzQmlsUDV1VVNyTlZ5OUNGZG9kVjVkV25TdGdPcW9DTXJKZV9SZw?oc=5",
-      "published": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "title": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class - On3",
+      "summary": "Meet The Commits: Miami adds another five-star to nation's No. 1 ranked recruiting class&nbsp;&nbsp;On3",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaXRKbWhwTG41aDVKZmVmd2paS2hwdDk3TmMyVXZBOVBhR05BdWZBZ2N3QzQ5ZW1kdUJSZ1d0X19fM29FZVZlRzNmaURIeUtEV2NMRmdHbXVnelZLRVphR05PYV94M1FuUDcxQldmX0FJUHNwXzFqelRsN2VDM0ttd0xFY3pVb3VGTVkwVTkxVWRpVEVoUXJxUkNMbUd4OWxxTUxzVjV4SjFqTGVKdlY2YjdjVmYxVWlEYlAtZ2d5V2VpQUhjbTNSaUprdEhqLXM?oc=5",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
       "source": "Rivals Recruiting"
     },
     {
@@ -2568,6 +2574,13 @@
       "source": "On3 Recruiting"
     },
     {
+      "title": "Four-star Texas A&M commit flips to Miami Hurricanes - Aggies Wire",
+      "summary": "Four-star Texas A&amp;M commit flips to Miami Hurricanes&nbsp;&nbsp;Aggies Wire",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWlzblBmM0dMa19Ga1U0UDRILVB3ODlMcXdjNUJpY3RTMmFMV1ZRbXNZRlFWa0pJampXdjR2NjQ0ekFLcXZGcXJrck1TMl94aGU1aGlPME9aenNjRm9yQ2JmYlZfSWFsZVdQZmpWdHd3WDNHQm55bWpSb3hVWjY5cmNsclN2SGR3NXVFOVh5MEdWZEZ4bS1zcVpWV2E3ejdpOURvOGQxaDlRYW5tTzBTTy1uRlYxc0NQNFFqSDZHNGtMWGQxMjMtMXZvbUF0Tm5LOVM2ZFcyTjItMzZ5eFN3YmRiR3BtRmN4ZGc?oc=5",
+      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "source": "On3 Recruiting"
+    },
+    {
       "title": "Miami has the No. 1 recruiting class in the country following a decommitment from 5-star OL Mark Matthews - 247Sports",
       "summary": "Miami has the No. 1 recruiting class in the country following a decommitment from 5-star OL Mark Matthews&nbsp;&nbsp;247Sports",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQa0xIUWl3MkpTQUFMOUVxQllrQ1RyZ2JMaDNjMHdvMGxtTzRqUS1LR2t4MVd3SFp5ck9MdnUxaEk5UDByc3JQSEo5MDBFNl9RY1c1QUo5UTZKcmJoREpGMkJtbzgzRmgzZS1UbmlfU2hCblFndTBYaUIzNlFRRmFMRDdvS2xIbTgyQnlZcFB0Tk14aWoxS1dFTVFEMzMyTmpiQ19qdVJzSy1fZ0o1YVBoUlFJTTZxdkpzdFduYUduanVJMFlJN2dqUG51aThhMEgxMHNrYm9ralItUVBRVFg1OTR1Z0QwX3VzTURNUy0wUEg?oc=5",
@@ -2586,13 +2599,6 @@
       "summary": "The Benefit of USC's No-Visit Policy for Recruits&nbsp;&nbsp;Sports Illustrated",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQendVcXpURXFxeHBaQzkzNFlrdHROcklXV3JtV0FIMUpESjhQeU5yMVJCa2JLNXFMcVd6N0tRMFFPSlBVZldlZnExdXhzTi05eU5ZNkdLWWpuaEszeHNuQXlhVWNlNnQyMXJmeGNGSk53dHF3VjlwT1F0VkZSbll3RDFTTnNtOURFLU1OdEwyWmR1OG5MQS1nNnJqcUJpN2VUbGNIYWI3ZHR0VGs?oc=5",
       "published": "Fri, 03 Jul 2026 07:00:00 GMT",
-      "source": "On3 Recruiting"
-    },
-    {
-      "title": "Four-star Texas A&M commit flips to Miami Hurricanes - Aggies Wire",
-      "summary": "Four-star Texas A&amp;M commit flips to Miami Hurricanes&nbsp;&nbsp;Aggies Wire",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWlzblBmM0dMa19Ga1U0UDRILVB3ODlMcXdjNUJpY3RTMmFMV1ZRbXNZRlFWa0pJampXdjR2NjQ0ekFLcXZGcXJrck1TMl94aGU1aGlPME9aenNjRm9yQ2JmYlZfSWFsZVdQZmpWdHd3WDNHQm55bWpSb3hVWjY5cmNsclN2SGR3NXVFOVh5MEdWZEZ4bS1zcVpWV2E3ejdpOURvOGQxaDlRYW5tTzBTTy1uRlYxc0NQNFFqSDZHNGtMWGQxMjMtMXZvbUF0Tm5LOVM2ZFcyTjItMzZ5eFN3YmRiR3BtRmN4ZGc?oc=5",
-      "published": "Wed, 21 Oct 2026 07:00:00 GMT",
       "source": "On3 Recruiting"
     },
     {
